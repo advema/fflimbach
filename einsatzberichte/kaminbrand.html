@@ -1,0 +1,2029 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kaminbrand am 16.05.2020 · Feuerwehr Hünstetten-Limbach</title>
+  <meta name="description" content="Die Feuerwehr Hünstetten wurde am Samstagmorgen zu einem Kaminbrand nach Limbach alarmiert. Beim Eintreffen an der Einsatzstelle schlugen bereits die ">
+  <meta name="theme-color" content="#921918">
+    <link rel="preload" href="../assets/fonts/saira-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/saira-800-62.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/saira-800-50.woff2" as="font" type="font/woff2" crossorigin>
+    <style>/* ==========================================================================
+   Feuerwehr Hünstetten-Limbach — Stylesheet
+   Werte aus DESIGN.md. Nur Vollfarben: keine Verläufe, keine Transparenz,
+   kein opacity auf Text, keine Schatten. Alle Inhalte im selben Container.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Saira";
+  src: url("../assets/fonts/saira-var.woff2") format("woff2-variations");
+  font-weight: 400 750;  /* 800 liefern die festen Schnitte unten */
+  font-stretch: 50% 100%;
+  font-display: swap;
+}
+/* Feste Schnitte für große Überschriften und Zahlen (je ~10 KB, werden vorgeladen):
+   stehen nach der variablen Schrift und gewinnen deshalb bei exakt passender Breite/Stärke. */
+@font-face { font-family: "Saira"; src: url("../assets/fonts/saira-800-62.woff2") format("woff2"); font-weight: 800; font-stretch: 62.5%; font-display: optional; }
+@font-face { font-family: "Saira"; src: url("../assets/fonts/saira-800-50.woff2") format("woff2"); font-weight: 800; font-stretch: 50%; font-display: optional; }
+/* Ersatzschrift mit Saira-Maßen: beim Nachladen der Textschrift verschiebt sich nichts */
+@font-face { font-family: "Saira Ersatz"; src: local("Arial"), local("ArialMT"), local("Helvetica"); size-adjust: 103.9%; ascent-override: 109.2%; descent-override: 42.2%; line-gap-override: 0%; }
+
+:root {
+  --wehrrot: #921918;
+  --nachtblau: #00354E;
+  --reflex: #FBF039;
+  --russ: #1B1F22;
+  --kalk: #EEF2F4;
+  --weiss: #FFFFFF;
+  --art-brand: #921918;
+  --art-hilfe: #00354E;
+  --art-bma: #9A4A00;
+  --art-fehl: #545F69;
+
+  --s-xs: .875rem;      /* kleinste Schrift auf der Seite: 14 px */
+  --s-body: 1.125rem;   /* 18 px Fließtext */
+  --s-m: 1.375rem;
+  --s-l: 1.875rem;
+  --s-xl: 2.5rem;
+  --s-2xl: 3.5rem;
+  --s-3xl: 4.75rem;
+  --s-4xl: 7rem;
+
+  --rand: clamp(1.25rem, 4vw, 3rem);
+  --max: 1320px;
+  --kopf-h: 5.5rem;
+  --weich: cubic-bezier(.2, .7, .1, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--kopf-h) + 1rem); scroll-padding-bottom: 5rem; }
+body {
+  margin: 0; background: var(--weiss); color: var(--russ);
+  font: 400 var(--s-body)/1.65 "Saira", "Saira Ersatz", Arial, sans-serif; font-stretch: 100%;
+  text-rendering: optimizeLegibility;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+h1, h2, h3, h4 { margin: 0; }
+p { margin: 0 0 1em; }
+p:last-child { margin-bottom: 0; }
+button { font: inherit; color: inherit; }
+ul, ol { margin: 0; }
+
+.wrap { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: var(--rand); }
+
+/* --- Typo-Rollen -------------------------------------------------------- */
+.display, .h1, .h2 { font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; letter-spacing: -.005em; line-height: .95; }
+.h1 { font-size: clamp(var(--s-2xl), 7vw, var(--s-3xl)); }
+.h2 { font-size: clamp(var(--s-xl), 5vw, var(--s-2xl)); }
+.h3 { font-size: var(--s-l); font-stretch: 75%; font-weight: 750; line-height: 1.05; text-transform: uppercase; }
+:where(span, a, b, strong, small, dt, summary, label, button, figcaption, th) { line-height: 1.3; }
+.label {
+  font-size: var(--s-xs); font-stretch: 87.5%; font-weight: 700; line-height: 1.25;
+  letter-spacing: .06em; text-transform: uppercase; font-variant-numeric: tabular-nums;
+}
+.lead { font-size: var(--s-m); line-height: 1.5; }
+.zahl { font-variant-numeric: tabular-nums; }
+
+/* --- Barrierefreiheit --------------------------------------------------- */
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 100; background: var(--reflex); color: var(--russ); padding: .75rem 1rem; font-weight: 700; }
+.skip:focus { top: 1rem; }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:focus-visible { outline: 3px solid var(--reflex); outline-offset: 0; box-shadow: 0 0 0 6px var(--russ); }
+main:focus { outline: none; }
+
+/* --- Knöpfe ------------------------------------------------------------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .6rem;
+  min-height: 3rem; padding: .7rem 1.35rem; border: 2px solid currentColor; border-radius: 2px;
+  font-size: 1rem; font-stretch: 87.5%; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
+  text-decoration: none; cursor: pointer; transition: background-color .15s, color .15s, border-color .15s;
+}
+.btn svg { width: 1.2em; height: 1.2em; transition: transform .2s var(--weich); }
+.btn:hover svg { transform: translateX(4px); }
+.btn--reflex { background: var(--reflex); border-color: var(--reflex); color: var(--russ); }
+.btn--reflex:hover { background: var(--weiss); border-color: var(--weiss); }
+.btn--rot { background: var(--wehrrot); border-color: var(--wehrrot); color: var(--weiss); }
+.btn--rot:hover { background: var(--nachtblau); border-color: var(--nachtblau); }
+.btn--linie { background: var(--weiss); color: var(--russ); }
+.btn--linie:hover { background: var(--nachtblau); color: var(--weiss); border-color: var(--nachtblau); }
+.pfeil-link {
+  display: inline-flex; align-items: center; gap: .5rem; color: var(--wehrrot); text-decoration: none;
+  font-size: 1rem; font-stretch: 87.5%; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
+  border-bottom: 2px solid currentColor; padding-bottom: .15rem;
+}
+.pfeil-link:hover { color: var(--russ); }
+.pfeil-link svg { width: 1.1em; height: 1.1em; }
+
+/* --- Kopf ------------------------------------------------------------------ */
+.kopf { position: sticky; top: 0; z-index: 40; background: var(--weiss); border-bottom: 4px solid var(--wehrrot); }
+.kopf-innen { display: flex; align-items: center; gap: 1.5rem; min-height: var(--kopf-h); max-width: 1440px; margin-inline: auto; padding-inline: var(--rand); }
+.logo { flex: none; display: block; }
+.logo img { width: auto; height: 4.25rem; }
+.kopf nav { display: flex; align-items: center; gap: 1.25rem; margin-left: auto; }
+.nav-liste { display: flex; align-items: center; list-style: none; padding: 0; }
+.nav-link {
+  display: inline-flex; align-items: center; gap: .35rem; padding: .75rem .9rem;
+  background: none; border: 0; border-bottom: 3px solid var(--weiss); cursor: pointer; text-decoration: none;
+  font-size: 1rem; font-stretch: 87.5%; font-weight: 650; letter-spacing: .08em; text-transform: uppercase;
+}
+.nav-link:hover, .nav-link[aria-current="page"], .nav-gruppe.ist-aktiv > .nav-link { border-bottom-color: var(--wehrrot); color: var(--wehrrot); }
+.nav-gruppe { position: relative; }
+.nav-schalter svg { transition: transform .2s; }
+.nav-schalter[aria-expanded="true"] svg { transform: rotate(180deg); }
+
+@keyframes klapp { from { transform: translateY(-.4rem); } to { transform: none; } }
+
+.nav-extra { display: flex; align-items: center; gap: .3rem; }
+.nav-social { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 2px; background: var(--wehrrot); color: var(--weiss); }
+.nav-social:hover { background: var(--nachtblau); }
+.nav-social svg { width: 1.25rem; height: 1.25rem; }
+.nav-mitmachen { margin-left: 0; min-height: 0; height: 3rem; padding-block: 0; }
+.menue-knopf { display: none; margin-left: auto; width: 3rem; height: 3rem; background: var(--nachtblau); border: 0; border-radius: 2px; cursor: pointer; }
+.menue-knopf span, .menue-knopf span::before, .menue-knopf span::after { display: block; width: 1.4rem; height: 2px; background: var(--weiss); margin: auto; position: relative; content: ""; }
+.menue-knopf span::before { position: absolute; top: -7px; }
+.menue-knopf span::after { position: absolute; top: 7px; }
+
+@media (max-width: 1080px) {
+  .menue-knopf { display: block; }
+  .kopf nav {
+    display: none; position: absolute; left: 0; right: 0; top: 100%; flex-direction: column; align-items: stretch; gap: 0;
+    background: var(--nachtblau); padding: .5rem 0 1.25rem; max-height: calc(100vh - var(--kopf-h)); overflow-y: auto;
+  }
+  .kopf nav[data-offen] { display: flex; }
+  .nav-liste { flex-direction: column; align-items: stretch; }
+  .nav-link { color: var(--weiss); border-bottom: 0; padding: 1rem var(--rand); width: 100%; justify-content: space-between; font-size: 1.125rem; }
+  .nav-link:hover, .nav-link[aria-current="page"], .nav-gruppe.ist-aktiv > .nav-link { color: var(--reflex); }
+  
+  
+  .nav-extra { padding: 1rem var(--rand) 0; }
+  .nav-mitmachen { flex: 1; }
+  .logo img { height: 3rem; }
+}
+
+/* --- Schnellleiste --------------------------------------------------------- */
+.schnell { position: fixed; z-index: 35; right: 0; top: 50%; transform: translateY(-50%); display: flex; flex-direction: column; }
+.schnell a, .schnell-112 {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .3rem;
+  width: 5.5rem; height: 5.5rem; margin: 0; text-decoration: none;
+  background: var(--nachtblau); color: var(--weiss); border-bottom: 1px solid var(--russ);
+}
+.schnell a:hover { background: var(--wehrrot); }
+.schnell-112 { background: var(--wehrrot); }
+.schnell svg { width: 1.6rem; height: 1.6rem; }
+.schnell .label { font-size: .8125rem; letter-spacing: .04em; }
+.schnell b { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; line-height: 1; }
+@media (max-width: 1400px) { .schnell { display: none; } }
+@media (max-width: 760px) {
+  .schnell { display: grid; grid-template-columns: repeat(4, 1fr); top: auto; bottom: 0; left: 0; transform: none; }
+  .schnell a, .schnell-112 { width: auto; height: 4rem; border-bottom: 0; border-right: 1px solid var(--russ); }
+  body { padding-bottom: 4rem; }
+}
+
+/* --- Einblenden (nur mit JS, sonst sofort sichtbar) ------------------------- */
+.js .einblenden { transform: translateY(2.5rem); clip-path: inset(0 0 100% 0); transition: transform .9s var(--weich), clip-path .9s var(--weich); }
+.js .einblenden.ist-da { transform: none; clip-path: inset(-1rem -1rem -1rem -1rem); }
+.js .einblenden:nth-child(2) { transition-delay: .08s; }
+.js .einblenden:nth-child(3) { transition-delay: .16s; }
+.js .bild-auftritt { clip-path: inset(0 100% 0 0); transition: clip-path 1.1s var(--weich); }
+.js .bild-auftritt.ist-da { clip-path: inset(-2rem -2rem -2rem -2rem); }
+.js .bild-auftritt img { transform: scale(1.12); transition: transform 1.6s var(--weich); }
+.js .bild-auftritt.ist-da img { transform: none; }
+
+/* --- Bühne (Startseite) ------------------------------------------------------ */
+.buehne { position: relative; background: var(--wehrrot); color: var(--weiss); }
+.folien { position: relative; height: clamp(22rem, 60vh, 40rem); overflow: hidden; background: var(--russ); }
+.folie { position: absolute; inset: 0; margin: 0; visibility: hidden; }
+.folie.ist-aktiv { visibility: visible; z-index: 1; }
+html:not(.js) .folie:first-child { visibility: visible; }
+.folie img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.04); }
+.folie.ist-aktiv img { animation: kenburns 9s linear forwards; }
+.folie.ist-neu img { animation: reinzoom 1.2s var(--weich), kenburns 9s 1.2s linear forwards; }
+@keyframes kenburns { from { transform: scale(1.04); } to { transform: scale(1.14); } }
+@keyframes reinzoom { from { transform: scale(1.22) translateX(3%); } to { transform: scale(1.04); } }
+.folie .folie-titel {
+  position: absolute; left: var(--rand); top: 1.5rem; z-index: 2; background: var(--nachtblau); color: var(--weiss);
+  padding: .5rem .85rem; font-size: var(--s-xs); font-stretch: 87.5%; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+}
+.folie.ist-neu .folie-titel { animation: unterzeile .7s .55s var(--weich) both; }
+@keyframes unterzeile { from { transform: translateX(-120%); } to { transform: none; } }
+/* Der Wischer läuft über die ganze Bühne (auch hinter dem blauen Feld):
+   Reflexstreifen, schwarzes Band, breiter roter Balken, Reflexstreifen. In der Mitte,
+   wenn Rot das ganze Bild deckt, wechselt das Foto. */
+.wischer { position: absolute; inset: 0; z-index: 2; overflow: hidden; pointer-events: none; }
+.wischer i { position: absolute; top: -20%; bottom: -20%; transform: translateX(115vw) skewX(-16deg); }
+.wischer i:nth-child(1) { left: 0; width: 4.5rem; background: var(--reflex); }
+.wischer i:nth-child(2) { left: 4.5rem; width: 28vw; background: var(--russ); }
+.wischer i:nth-child(3) { left: calc(4.5rem + 28vw); width: 150vw; background: var(--wehrrot); }
+.wischer i:nth-child(4) { left: calc(4.5rem + 178vw); width: 2.5rem; background: var(--reflex); }
+.wischer.laeuft i { animation: wischer 1.35s cubic-bezier(.65, 0, .35, 1) both; }
+.wischer.laeuft i:nth-child(2) { animation-delay: .03s; }
+@keyframes wischer { from { transform: translateX(115vw) skewX(-16deg); } to { transform: translateX(-205vw) skewX(-16deg); } }
+.folien-fortschritt { position: absolute; left: 0; top: 0; z-index: 4; height: 6px; width: 100%; background: var(--reflex); transform-origin: left; transform: scaleX(0); }
+.folien-fortschritt.laeuft { animation: fortschritt 7s linear forwards; }
+@keyframes fortschritt { to { transform: scaleX(1); } }
+.buehne-unten { position: relative; z-index: 3; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: stretch; margin-top: -5rem; }
+.buehne-feld { background: var(--nachtblau); padding: clamp(1.5rem, 3vw, 2.25rem) clamp(1.5rem, 3.5vw, 2.75rem); }
+.buehne-feld .label { display: block; color: var(--reflex); margin-bottom: 1rem; }
+.buehne-feld h1 { font-size: clamp(var(--s-2xl), 6.5vw, 5.75rem); }
+.buehne-feld p { font-size: 1.25rem; line-height: 1.45; margin: 1rem 0 1.25rem; }
+.buehne-aktionen { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; }
+.buehne-aktionen .pfeil-link { color: var(--weiss); }
+.buehne-aktionen .pfeil-link:hover { color: var(--reflex); }
+.buehne-stand { padding: clamp(1.75rem, 4vw, 3rem); display: flex; flex-direction: column; justify-content: flex-end; gap: .75rem; margin-top: 5rem; }
+.buehne-stand .label { color: var(--reflex); }
+.buehne-stand b { display: block; font-size: clamp(var(--s-3xl), 10vw, 9rem); font-stretch: 50%; font-weight: 800; line-height: .8; font-variant-numeric: tabular-nums; }
+.buehne-stand .text { font-size: var(--s-m); font-stretch: 75%; font-weight: 700; text-transform: uppercase; line-height: 1.1; }
+.buehne-steuer { position: absolute; z-index: 4; right: calc(var(--rand) + 5.5rem); top: 1.5rem; display: flex; gap: .4rem; align-items: center; }
+@media (max-width: 1400px) { .buehne-steuer { right: var(--rand); } }
+.buehne-steuer button { display: grid; place-items: center; width: 3rem; height: 3rem; border: 0; cursor: pointer; background: var(--weiss); color: var(--russ); }
+.buehne-steuer button:hover { background: var(--reflex); }
+.buehne-steuer svg { width: 1.3rem; height: 1.3rem; }
+.buehne-punkte { display: flex; gap: .35rem; margin-right: .5rem; }
+.buehne-punkte button { width: 2.75rem; background: var(--nachtblau); color: var(--weiss); font-weight: 700; font-variant-numeric: tabular-nums; }
+.buehne-punkte button:hover { background: var(--weiss); color: var(--russ); }
+.buehne-punkte button[aria-current="true"] { background: var(--wehrrot); color: var(--weiss); }
+[data-pause][data-zustand="laeuft"] .ico-start, [data-pause][data-zustand="steht"] .ico-pause { display: none; }
+@media (max-width: 900px) {
+  .folien { height: clamp(20rem, 58vh, 34rem); }
+  .buehne-unten { grid-template-columns: 1fr; margin-top: -3rem; }
+  .buehne-unten.wrap { padding-inline: 0; }
+  .buehne-feld { margin-inline: var(--rand); }
+  .buehne-stand { margin-top: 0; flex-direction: row; align-items: baseline; flex-wrap: wrap; padding-inline: var(--rand); }
+  .buehne-stand .label { width: 100%; }
+  .buehne-steuer { top: 1rem; right: var(--rand); }
+  .buehne-punkte { display: none; }
+  .folie .folie-titel { top: auto; bottom: 4rem; }
+  .buehne-steuer button { width: 2.75rem; height: 2.75rem; }
+}
+
+/* --- Einsatzticker ---------------------------------------------------------- */
+.ticker { background: var(--wehrrot); color: var(--weiss); border-top: 3px solid var(--weiss); }
+.ticker-innen { display: flex; align-items: stretch; }
+.ticker-kopf { flex: none; display: flex; align-items: center; gap: .9rem; padding: 1rem var(--rand) 1rem 1.25rem; background: var(--nachtblau); }
+.ticker-kopf .lottie { width: 4.25rem; height: 4.25rem; flex: none; }
+.ticker-kopf .label { color: var(--reflex); display: block; }
+.ticker-kopf b { display: block; font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; }
+.ticker-bahn { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; flex: 1; scrollbar-width: none; }
+.ticker-bahn::-webkit-scrollbar { display: none; }
+.melder {
+  flex: none; scroll-snap-align: start; display: grid; grid-template-columns: auto 1fr; gap: .1rem 1rem; align-items: start; align-content: center;
+  width: 21rem; padding: 1.1rem 1.5rem; border-right: 2px solid var(--russ); text-decoration: none; color: var(--weiss);
+  transition: background-color .15s;
+}
+.melder:hover { background: var(--nachtblau); }
+.melder-zeit { grid-row: span 2; font-size: var(--s-2xl); font-stretch: 50%; font-weight: 800; line-height: .85; font-variant-numeric: tabular-nums; }
+.melder-art { font-size: var(--s-xs); font-stretch: 87.5%; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--reflex); }
+.melder-titel { font-weight: 650; font-size: 1.125rem; line-height: 1.25; }
+.ticker-steuer { flex: none; display: flex; }
+.ticker-steuer button { width: 3.5rem; border: 0; border-left: 2px solid var(--russ); background: var(--wehrrot); color: var(--weiss); cursor: pointer; display: grid; place-items: center; }
+.ticker-steuer button:hover { background: var(--nachtblau); }
+.ticker-steuer svg { width: 1.4rem; height: 1.4rem; }
+.ticker-alle { flex: none; display: flex; align-items: center; gap: .5rem; padding: 0 var(--rand); background: var(--reflex); color: var(--russ); text-decoration: none; font-stretch: 75%; font-weight: 800; text-transform: uppercase; font-size: var(--s-m); }
+.ticker-alle:hover { background: var(--weiss); }
+@media (max-width: 860px) {
+  .ticker-innen { flex-wrap: wrap; }
+  .ticker-kopf { width: 100%; padding-block: .75rem; }
+  .ticker-kopf .lottie { width: 3.25rem; height: 3.25rem; }
+  .ticker-bahn { flex: 1 0 100%; order: 2; }
+  .melder { width: 17.5rem; }
+  .ticker-steuer { display: none; }
+  .ticker-alle { order: 3; width: 100%; min-height: 3.5rem; justify-content: center; }
+}
+
+/* --- Abschnitte ------------------------------------------------------------ */
+.abschnitt { padding: clamp(3.5rem, 8vw, 7rem) 0; }
+.abschnitt--kalk { background: var(--kalk); }
+.abschnitt--dicht { padding: clamp(2rem, 5vw, 3.5rem) 0; }
+.abschnitt-kopf { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1rem 2rem; margin-bottom: 2.75rem; }
+.abschnitt-kopf .label { display: block; color: var(--wehrrot); margin-bottom: .75rem; }
+
+/* Ehrenamt: Text, Bild, Kasten über die ganze Breite */
+.ehrenamt { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 2.5rem 2rem; align-items: start; }
+.ehrenamt-text { grid-column: 1 / span 7; }
+.ehrenamt-text .h2 { margin-bottom: 1.5rem; }
+.ehrenamt-seite { grid-column: 8 / -1; display: grid; gap: 2.5rem; }
+.wenn { list-style: none; margin: 2rem 0; padding: 0; display: grid; gap: .6rem; }
+.wenn li { font-size: var(--s-m); font-weight: 650; line-height: 1.3; padding: 1rem 1.25rem; border-left: 8px solid var(--wehrrot); background: var(--kalk); }
+.kasten-rot { background: var(--wehrrot); color: var(--weiss); padding: 1.75rem; display: grid; grid-template-columns: 1fr auto; gap: 0 1rem; }
+.kasten-rot .lottie { width: 5.5rem; height: 5.5rem; grid-column: 2; grid-row: 1 / span 2; }
+.kasten-rot h3 { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; }
+.kasten-rot dl { grid-column: 1 / -1; margin: 1rem 0 1.5rem; }
+.kasten-rot dt { color: var(--reflex); margin-top: 1rem; }
+.kasten-rot dd { margin: .2rem 0 0; font-weight: 600; font-size: 1.125rem; }
+.kasten-rot .btn { grid-column: 1 / -1; justify-self: start; }
+@media (max-width: 960px) { .ehrenamt { grid-template-columns: minmax(0, 1fr); } .ehrenamt-text, .ehrenamt-seite { grid-column: 1 / -1; } }
+
+/* Bildinszenierung: Bild mit massivem Farbblock dahinter, versetzt */
+.bildversatz { position: relative; margin: 0 1.25rem 1.25rem 0; }
+.bildversatz::before { content: ""; position: absolute; inset: 1.25rem -1.25rem -1.25rem 1.25rem; background: var(--wehrrot); }
+.bildversatz--blau::before { background: var(--nachtblau); }
+.bildversatz--gelb::before { background: var(--reflex); }
+.bildversatz > * { position: relative; }
+.bildversatz img { width: 100%; object-fit: cover; }
+.bildversatz > div { overflow: hidden; }
+
+/* Randloses Bildband mit großer Zeile */
+.bildband { position: relative; margin: 0; overflow: hidden; background: var(--russ); }
+.bildband img { width: 100%; height: clamp(18rem, 48vw, 38rem); object-fit: cover; }
+.bildband-text { position: absolute; left: 0; bottom: 0; background: var(--wehrrot); color: var(--weiss); padding: 1.25rem var(--rand); }
+.bildband-text b { display: block; font-size: clamp(var(--s-l), 4vw, var(--s-2xl)); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: .95; }
+.bildband-text .label { color: var(--reflex); }
+
+/* Abteilungen als große Zeilen mit Bild */
+.abteilungen { list-style: none; padding: 0; border-top: 3px solid var(--russ); }
+.abteilungen a {
+  display: grid; grid-template-columns: 12rem minmax(12rem, 4fr) 6fr auto; gap: 1rem 2.5rem; align-items: center;
+  padding: 1.5rem 0; border-bottom: 3px solid var(--russ); text-decoration: none;
+}
+.abteilungen .bild { overflow: hidden; aspect-ratio: 4 / 3; background: var(--russ); }
+.abteilungen .bild img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--weich); }
+.abteilungen a:hover .bild img { transform: scale(1.08); }
+.abteilungen .h2 { color: var(--russ); transition: color .15s; }
+.abteilungen a:hover .h2 { color: var(--wehrrot); }
+.abteilungen svg.ico { width: 2.75rem; height: 2.75rem; color: var(--wehrrot); transition: transform .2s var(--weich); }
+.abteilungen a:hover svg.ico { transform: translateX(8px); }
+@media (max-width: 860px) {
+  .abteilungen a { grid-template-columns: 5rem minmax(0, 1fr) auto; gap: .75rem 1rem; }
+  .abteilungen .h2 { font-size: clamp(1.75rem, 8vw, 2.5rem); overflow-wrap: anywhere; }
+  
+  .abteilungen p { grid-column: 1 / -1; grid-row: 2; }
+}
+
+/* Technik-Teaser */
+.technik-teaser { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+.technik-teaser .funkruf { margin: .75rem 0 1.25rem; }
+@media (max-width: 860px) { .technik-teaser { grid-template-columns: 1fr; } }
+
+/* --- Bilanz + Strichliste ------------------------------------------------- */
+
+.arten { display: grid; grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr)); list-style: none; padding: 0; border-top: 3px solid var(--russ); }
+.arten li { padding: .9rem 1rem; border-right: 1px solid var(--russ); }
+.arten li:first-child { padding-left: 0; }
+.arten li:last-child { border-right: 0; }
+.arten b { display: block; font-size: var(--s-xl); font-stretch: 62.5%; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.art-punkt { display: inline-block; width: .85rem; height: .85rem; margin-right: .45rem; vertical-align: -1px; }
+.strichliste { list-style: none; padding: 0; display: grid; gap: .55rem; }
+.strichliste li { display: grid; grid-template-columns: 4rem 1fr 3rem; gap: 1.25rem; align-items: center; }
+.strichliste .jahr { font-size: 1.125rem; font-stretch: 75%; font-weight: 750; font-variant-numeric: tabular-nums; }
+.strichliste .jahr a { text-decoration: none; }
+.strichliste .jahr a:hover { color: var(--wehrrot); text-decoration: underline; }
+
+@media (max-width: 760px) {
+  
+  .arten { grid-template-columns: 1fr 1fr; }
+  .arten li { border-right: 0; border-bottom: 1px solid var(--russ); padding-left: 0; }
+  .strichliste li { grid-template-columns: 3rem 1fr 2.25rem; gap: .6rem; }
+  
+  
+}
+
+/* --- 112-Band --------------------------------------------------------------- */
+.notfall { background: var(--wehrrot); color: var(--weiss); }
+.reflexstreifen { height: 1.1rem; background: repeating-linear-gradient(-45deg, var(--reflex) 0 18px, var(--wehrrot) 18px 36px); }
+.notfall-innen { display: flex; align-items: center; justify-content: center; gap: 1rem 2rem; padding: 1.25rem var(--rand); }
+.notfall-innen p { display: flex; align-items: center; gap: 1.25rem; margin: 0; flex-wrap: wrap; justify-content: center; }
+.notfall-innen .label { font-size: var(--s-m); }
+.notfall-innen b { font-size: var(--s-3xl); font-stretch: 50%; font-weight: 800; line-height: .85; color: var(--reflex); }
+
+@media (max-width: 600px) {  .notfall-innen { gap: .5rem; } }
+
+/* --- Fuß ------------------------------------------------------------------- */
+.fuss { background: var(--nachtblau); color: var(--weiss); padding: clamp(3rem, 6vw, 4.5rem) 0 1.75rem; }
+.fuss a { color: var(--weiss); text-decoration: none; }
+.fuss a:hover { color: var(--reflex); text-decoration: underline; }
+.fuss-claim { font-size: clamp(var(--s-xl), 5vw, var(--s-2xl)); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: .95; margin-bottom: 3rem; }
+.fuss-claim span { color: var(--reflex); }
+.fuss-raster { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 2rem; }
+.fuss h2 { font-size: var(--s-xs); font-stretch: 87.5%; font-weight: 700; line-height: 1.25; letter-spacing: .06em; text-transform: uppercase; color: var(--reflex); margin-bottom: 1rem; }
+.fuss ul { list-style: none; padding: 0; display: grid; gap: .5rem; }
+.fuss address { font-style: normal; }
+.social { display: flex; gap: .5rem; margin-top: 1.25rem; }
+.social a { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; background: var(--weiss); color: var(--nachtblau); }
+.social a:hover { background: var(--reflex); color: var(--russ); }
+.social svg { width: 1.25rem; height: 1.25rem; }
+.fuss-unten { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 2px solid var(--weiss); }
+.fuss-recht { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.advema-signatur { display: inline-flex; align-items: center; gap: .5em; font-size: var(--s-xs); letter-spacing: .1em; text-transform: uppercase; }
+.advema-signatur img { height: 1.2em; width: auto; }
+@media (max-width: 900px) { .fuss-raster { grid-template-columns: 1fr 1fr; } .fuss-raster > :first-child { grid-column: 1 / -1; } }
+
+/* --- Seitenkopf ---------------------------------------------------------------- */
+.seitenkopf { background: var(--kalk); padding: clamp(3rem, 6vw, 5rem) 0 clamp(2rem, 4vw, 3rem); border-bottom: 3px solid var(--russ); }
+.seitenkopf .label { display: block; color: var(--wehrrot); margin-bottom: 1rem; }
+.seitenkopf .lead { margin-top: 1.25rem; }
+.seitenkopf .lead a { color: var(--reflex); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.seitenkopf .lead a:hover { color: var(--weiss); }
+.seitenkopf--dunkel { background: var(--nachtblau); color: var(--weiss); border-bottom: 0; }
+.seitenkopf--dunkel .label { color: var(--reflex); }
+.seitenkopf--bild { position: relative; background: var(--kalk); padding: 0; border-bottom: 0; }
+.seitenkopf--bild > img { width: 100%; height: clamp(16rem, 42vw, 32rem); object-fit: cover; }
+.seitenkopf--bild .wrap { position: relative; margin-top: -6rem; }
+.seitenkopf-feld { background: var(--nachtblau); color: var(--weiss); padding: clamp(1.5rem, 4vw, 2.75rem); }
+.seitenkopf--bild .label { color: var(--reflex); }
+
+/* --- Fließtext (volle Containerbreite) ----------------------------------------- */
+.text h2 { font-size: var(--s-l); font-stretch: 75%; font-weight: 750; text-transform: uppercase; line-height: 1.05; margin: 2.75rem 0 1rem; }
+.text h2:first-child { margin-top: 0; }
+.text h3 { font-size: var(--s-m); font-weight: 700; margin: 1.75rem 0 .5rem; }
+.text ul { padding-left: 1.25rem; margin: 0 0 1em; }
+.text li { margin-bottom: .4rem; }
+.text a { color: var(--wehrrot); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.text a:hover { color: var(--russ); }
+.zweispaltig { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+@media (max-width: 960px) { .zweispaltig { grid-template-columns: 1fr; } }
+/* Lange Texte: Inhaltsverzeichnis links, Text rechts — ganze Breite, lesbare Zeilen */
+.lesespalte { display: grid; grid-template-columns: minmax(22rem, 4fr) minmax(0, 8fr); gap: clamp(2rem, 5vw, 4.5rem); align-items: start; }
+.inhaltsverzeichnis { position: sticky; top: calc(var(--kopf-h) + 1.5rem); border-top: 6px solid var(--wehrrot); background: var(--kalk); padding: 1.25rem 1.5rem; }
+.inhaltsverzeichnis ol { list-style: none; padding: 0; display: grid; gap: .4rem; }
+.inhaltsverzeichnis a { text-decoration: none; font-weight: 600; }
+.inhaltsverzeichnis a:hover { color: var(--wehrrot); text-decoration: underline; }
+.inhaltsverzeichnis .label { display: block; margin-bottom: .75rem; color: var(--wehrrot); }
+@media (max-width: 1199px) { .lesespalte { grid-template-columns: 1fr; } .inhaltsverzeichnis { position: static; } }
+
+.kasten { background: var(--kalk); padding: 1.75rem; border-top: 6px solid var(--wehrrot); }
+
+.kasten h2 { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; margin-bottom: 1rem; }
+.kasten + .kasten, .bildversatz + .kasten { margin-top: 2.25rem; }
+/* Chronik: Rückblick 1934–1984 und Liste der Wehrführer */
+.rueckblick { border-top: 3px solid var(--russ); }
+.rueckblick .label { display: block; color: var(--wehrrot); margin-bottom: .6rem; }
+.rueckblick .text > .h2 { margin: 0 0 1rem; }
+.rueckblick .lead { margin-bottom: .5rem; }
+.wehrfuehrer-liste { position: sticky; top: calc(var(--kopf-h) + 1.5rem); }
+.wehrfuehrer-liste dl { margin: 0; }
+.wehrfuehrer-liste dl > div { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .75rem; align-items: baseline; padding: .55rem 0; border-top: 1px solid var(--russ); }
+.wehrfuehrer-liste dt { font-size: var(--s-xs); font-stretch: 87.5%; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--wehrrot); }
+.wehrfuehrer-liste dd { margin: 0; line-height: 1.3; }
+.wehrfuehrer-liste dd b { display: block; font-weight: 700; }
+.wehrfuehrer-liste dd span { display: block; font-size: .9375rem; margin-top: .15rem; }
+@media (max-width: 960px) { .wehrfuehrer-liste { position: static; } }
+.kasten .btn { margin-top: 1.25rem; }
+.links { list-style: none; padding: 0; display: grid; gap: .6rem; }
+
+/* --- Einsatzarchiv / -liste ------------------------------------------------- */
+.jahre { display: flex; overflow-x: auto; border-bottom: 3px solid var(--russ); margin-bottom: 2rem; scrollbar-width: thin; }
+.jahre a { flex: none; padding: .75rem 1.15rem; text-decoration: none; font-stretch: 75%; font-weight: 750; font-size: var(--s-m); font-variant-numeric: tabular-nums; }
+.jahre a:hover { background: var(--kalk); }
+.jahre a[aria-current="page"] { background: var(--nachtblau); color: var(--weiss); }
+
+.filter { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+.filter a { display: inline-flex; align-items: center; gap: .45rem; padding: .5rem .85rem; text-decoration: none; border: 2px solid var(--russ); border-radius: 2px; font-weight: 650; font-size: 1rem; }
+.filter a:hover { background: var(--kalk); }
+.filter a[aria-current="true"] { background: var(--nachtblau); color: var(--weiss); }
+
+.art-feld { display: inline-block; justify-self: start; padding: .4rem .65rem; color: var(--weiss); font-size: var(--s-xs); font-stretch: 87.5%; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+
+.jahreskarten { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
+.jahreskarten a { display: block; padding: 1.5rem; background: var(--weiss); border-top: 6px solid var(--russ); text-decoration: none; transition: border-color .15s, transform .2s var(--weich); }
+.jahreskarten a:hover { border-top-color: var(--wehrrot); transform: translateY(-4px); }
+.jahreskarten .jahr { display: block; font-size: var(--s-2xl); font-stretch: 50%; font-weight: 800; line-height: .9; }
+
+.jahreskarten p { margin: .75rem 0 0; }
+
+/* --- Einsatz-Detail ----------------------------------------------------------- */
+
+.bericht { font-size: 1.1875rem; line-height: 1.7; }
+/* Fachbegriffe im Bericht: gepunktet unterstrichen, Erklärung einzeilig über dem Wort mit Pfeil.
+   site.js schiebt das Kästchen per --v in den sichtbaren Bereich, der Pfeil bleibt über dem Wort. */
+.begriff { position: relative; white-space: nowrap; text-decoration: underline dotted var(--nachtblau); text-decoration-thickness: 2px; text-underline-offset: 4px; cursor: help; }
+.begriff:focus-visible { outline: 3px solid var(--reflex); outline-offset: 2px; }
+.begriff-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.begriff:hover .begriff-text, .begriff:focus .begriff-text {
+  clip: auto; overflow: visible; width: auto; height: auto; z-index: 20;
+  left: 50%; bottom: calc(100% + .7rem); transform: translateX(calc(-50% + var(--v, 0px)));
+  padding: .5rem .85rem .55rem; background: var(--nachtblau); color: var(--weiss);
+  font-size: .9375rem; font-weight: 600; line-height: 1.2; letter-spacing: .01em; text-decoration: none;
+}
+.begriff:hover .begriff-text::after, .begriff:focus .begriff-text::after {
+  content: ""; position: absolute; top: 100%; left: calc(50% - var(--v, 0px)); transform: translateX(-50%);
+  border: .45rem solid transparent; border-top-color: var(--nachtblau); border-bottom: 0;
+}
+@media (max-width: 400px) { .begriff:hover .begriff-text, .begriff:focus .begriff-text { font-size: .875rem; padding-inline: .7rem; } }
+}
+.bericht-leer { padding: 1.5rem; background: var(--kalk); }
+.daten { margin: 0; border-top: 3px solid var(--russ); }
+.daten > div { display: grid; grid-template-columns: 9rem 1fr; gap: 1rem; padding: .9rem 0; border-bottom: 1px solid var(--russ); }
+.daten dd { margin: 0; font-weight: 600; }
+.daten dd small { display: block; font-weight: 400; font-size: 1rem; }
+
+.galerie { display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: .5rem; margin-top: 2.5rem; }
+.galerie figure { margin: 0; min-width: 0; }
+.galerie img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+.galerie figcaption { margin-top: .3rem; font-size: .8125rem; line-height: 1.3; }
+/* Einsatzfotos: nicht anklick-, zieh- oder per Rechtsklick speicherbar (Screenshots lassen sich im Browser nicht verhindern) */
+.galerie img { pointer-events: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+
+.abschluss { margin-top: 3rem; padding: 1.5rem 1.75rem; background: var(--nachtblau); color: var(--weiss); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; align-items: center; }
+.abschluss b { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; }
+.abschluss .label { color: var(--reflex); }
+
+/* --- Personen mit Dienstgradabzeichen ------------------------------------------ */
+.leute { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 2.5rem 1.25rem; }
+.leute .foto { position: relative; margin-bottom: 1rem; overflow: hidden; background: var(--russ); }
+.leute .foto img { width: 100%; aspect-ratio: 1; object-fit: cover; transition: transform .6s var(--weich); }
+.leute li:hover .foto img { transform: scale(1.06); }
+.leute .abzeichen { position: absolute; left: .75rem; bottom: .75rem; width: 4.5rem; height: auto; outline: 2px solid var(--weiss); }
+.leute b { display: block; font-size: var(--s-m); font-weight: 650; line-height: 1.2; }
+.leute .funktion { display: block; color: var(--wehrrot); margin-top: .2rem; }
+.leute .grad { display: block; margin-top: .2rem; }
+.leute .mail { position: absolute; right: .75rem; bottom: .75rem; display: grid; place-items: center; width: 2.75rem; height: 2.75rem; background: var(--weiss); color: var(--nachtblau); outline: 2px solid var(--weiss); }
+.leute .mail:hover { background: var(--reflex); color: var(--russ); outline-color: var(--reflex); }
+.leute .mail .ico { width: 1.375rem; height: 1.375rem; }
+
+/* --- Fahrzeuge --------------------------------------------------------------- */
+.fahrzeug { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: clamp(2rem, 5vw, 5rem); padding: 3.5rem 0; border-top: 3px solid var(--russ); align-items: center; }
+.fahrzeug:nth-child(even) > :first-child { order: 2; }
+.fahrzeug .h2 { margin: .5rem 0 .75rem; }
+
+.fahrzeug--ausser .art-feld { background: var(--art-fehl); }
+.funkruf { font-size: var(--s-m); font-stretch: 75%; font-weight: 700; color: var(--wehrrot); }
+@media (max-width: 860px) { .fahrzeug { grid-template-columns: 1fr; } .fahrzeug:nth-child(even) > :first-child { order: 0; } }
+
+/* --- Chronik ------------------------------------------------------------------ */
+.chronik-jahrzehnt { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: 0 clamp(2rem, 5vw, 4.5rem); padding: 2.5rem 0; border-top: 3px solid var(--russ); }
+.chronik-jahrzehnt > h2 { font-size: clamp(var(--s-3xl), 9vw, 8rem); font-stretch: 50%; font-weight: 800; line-height: .8; color: var(--wehrrot); position: sticky; top: calc(var(--kopf-h) + 1.5rem); align-self: start; }
+.chronik-jahrzehnt > h2 small { display: block; font-size: var(--s-xs); font-stretch: 87.5%; letter-spacing: .06em; color: var(--russ); margin-top: .75rem; }
+.chronik { list-style: none; padding: 0; }
+.chronik > li { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: 1.5rem; padding: 1.5rem 0; border-bottom: 1px solid var(--russ); }
+.chronik > li:last-child { border-bottom: 0; }
+.chronik > li > div { padding-top: .4rem; }   /* Text beginnt auf Höhe der Jahreszahl in der Kachel */
+.chronik .jahr { font-size: var(--s-xl); font-stretch: 50%; font-weight: 800; line-height: .9; font-variant-numeric: tabular-nums; }
+.chronik b { display: block; font-size: var(--s-m); font-stretch: 75%; font-weight: 750; text-transform: uppercase; line-height: 1.1; margin-bottom: .35rem; text-wrap: balance; }
+.chronik .mit-bild { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.chronik .mit-bild img { width: 100%; max-height: 20rem; object-fit: contain; background: var(--kalk); }
+.chronik .einsatzjahr { display: inline-block; margin-top: .6rem; background: var(--nachtblau); color: var(--weiss); padding: .25rem .6rem; text-decoration: none; }
+.chronik .einsatzjahr:hover { background: var(--wehrrot); }
+@media (max-width: 760px) {
+  .chronik-jahrzehnt { grid-template-columns: 1fr; }
+  .chronik-jahrzehnt > h2 { position: static; margin-bottom: 1rem; }
+  .chronik > li { grid-template-columns: 4.25rem 1fr; gap: 1rem; }
+  .chronik .mit-bild { grid-template-columns: 1fr; }
+}
+
+/* --- Sonstiges ------------------------------------------------------------- */
+.schritte { list-style: none; counter-reset: s; padding: 0; border-top: 3px solid var(--russ); }
+.schritte li { counter-increment: s; display: grid; grid-template-columns: 4.5rem 1fr; gap: 1rem; padding: 1.4rem 0; border-bottom: 1px solid var(--russ); }
+.schritte li::before { content: counter(s); font-size: var(--s-2xl); font-stretch: 50%; font-weight: 800; line-height: .85; color: var(--wehrrot); }
+.schritte b { display: block; font-size: var(--s-m); margin-bottom: .25rem; }
+.schritte li > div, .chronik li div { line-height: 1.5; }
+.zahlenreihe { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); margin: 0 0 2.5rem; border-top: 3px solid var(--russ); }
+.zahlenreihe div { padding: 1rem 1.5rem 1rem 0; border-right: 1px solid var(--russ); }
+.zahlenreihe div + div { padding-left: 1.5rem; }
+.zahlenreihe div:last-child { border-right: 0; }
+.zahlenreihe b { display: block; font-size: var(--s-3xl); font-stretch: 50%; font-weight: 800; line-height: .9; color: var(--wehrrot); font-variant-numeric: tabular-nums; }
+.hinweisband { background: var(--reflex); color: var(--russ); }
+.hinweisband .wrap { display: flex; gap: 1rem; align-items: center; padding-block: 1rem; font-weight: 600; }
+.hinweisband svg { flex: none; width: 1.5rem; height: 1.5rem; }
+.leer { padding: 2rem; background: var(--kalk); }
+.ico { width: 1.25rem; height: 1.25rem; flex: none; }
+.lottie { display: block; }
+.lottie svg { display: block; }
+.wetterwarnung { background: var(--reflex); color: var(--russ); }
+.wetterwarnung-inhalt { display: flex; gap: 1rem; align-items: center; padding-block: .9rem; }
+.wetterwarnung-text { flex: 1; display: grid; }
+.wetterwarnung-quelle { font-size: var(--s-xs); font-weight: 700; text-transform: uppercase; letter-spacing: .06em; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  .js .einblenden, .js .bild-auftritt, .js .bild-auftritt img { transform: none !important; clip-path: none !important; }
+}
+@media print { .kopf, .schnell, .fuss, .notfall, .ticker, .buehne-steuer { display: none; } body { padding: 0; } }
+.seitenkopf--bild > img { animation: kopfbild 1.4s var(--weich) both; }
+@keyframes kopfbild { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0 0 0 0); } }
+.seitenkopf--bild .seitenkopf-feld { animation: kopffeld .9s .25s var(--weich) both; }
+@keyframes kopffeld { from { transform: translateY(2rem); clip-path: inset(0 0 100% 0); } to { transform: none; clip-path: inset(0 0 0 0); } }
+
+/* --- Einsatz-Mauer ------------------------------------------------------------- */
+.mauer { background: var(--kalk); padding: clamp(3rem, 6vw, 5rem) 0; border-top: 6px solid var(--wehrrot); }
+.mauer-kopf { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 2rem 3rem; align-items: end; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+.mauer-zahl .label { display: block; color: var(--wehrrot); margin-bottom: .5rem; }
+.mauer-zahl h2 { display: flex; align-items: flex-end; gap: 1rem; margin: 0; }
+.mauer-zahl h2 b { font-size: clamp(6rem, 17vw, 13rem); font-stretch: 50%; font-weight: 800; line-height: .78; color: var(--wehrrot); font-variant-numeric: tabular-nums; }
+.mauer-zahl h2 > span { font-size: clamp(var(--s-l), 3.4vw, var(--s-2xl)); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: .9; padding-bottom: .3rem; }
+.mauer-fakten { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; border-top: 3px solid var(--russ); }
+.mauer-fakten > div { padding: 1rem 1.25rem 0; border-left: 1px solid var(--russ); }
+.mauer-fakten > div:first-child { border-left: 0; padding-left: 0; }
+.mauer-fakten dt { color: var(--wehrrot); }
+.mauer-fakten dd { margin: .35rem 0 0; }
+.mauer-fakten b { display: block; font-size: var(--s-2xl); font-stretch: 50%; font-weight: 800; line-height: .95; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.mauer-fakten dd > span { display: block; font-size: 1rem; line-height: 1.35; margin-top: .25rem; }
+
+.mauer-saeulen { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(var(--jahre), minmax(0, 1fr)); gap: clamp(.25rem, 1vw, .9rem); align-items: end; height: clamp(14rem, 26vw, 21rem); }
+.mauer-saeulen li, .mauer-saeulen a { height: 100%; }
+.mauer-saeulen a { display: flex; flex-direction: column; justify-content: flex-end; text-decoration: none; }
+.mauer-steine { display: flex; flex-direction: column-reverse; gap: 2px; height: calc((100% - 5rem) * var(--h)); min-height: 2px; }
+.mauer-steine i { display: block; flex: 1 1 0; min-height: 2px; }
+.mauer-anzahl { font-size: var(--s-l); font-stretch: 50%; font-weight: 800; line-height: 1; text-align: center; margin-bottom: .4rem; font-variant-numeric: tabular-nums; }
+.mauer-jahr { display: block; text-align: center; font-weight: 750; font-stretch: 75%; font-size: 1.0625rem; padding-top: .55rem; margin-top: 4px; border-top: 4px solid var(--russ); height: 2.6rem; }
+.mauer-jahr .kurz { display: none; }
+.mauer-saeulen a:hover .mauer-steine, .mauer-saeulen a:focus-visible .mauer-steine { outline: 3px solid var(--russ); outline-offset: 3px; }
+.mauer-saeulen a:hover .mauer-jahr, .mauer-saeulen a:hover .mauer-anzahl { color: var(--wehrrot); }
+.js .mauer-saeulen .mauer-steine i { transform: translateY(-60vh); transition: transform .7s cubic-bezier(.3, 1.3, .5, 1); transition-delay: calc(var(--v) * 22ms); }
+.js .mauer-saeulen.ist-da .mauer-steine i { transform: none; }
+.js .mauer-saeulen { clip-path: inset(-4rem 0 -4rem 0); }
+.mauer-legende { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .75rem 2rem; margin-top: 2.5rem; }
+.mauer-legende li { display: flex; align-items: center; gap: .5rem; font-size: 1.0625rem; white-space: nowrap; }
+.mauer-legende i { width: 1.25rem; height: 1.25rem; }
+.mauer-legende b { font-stretch: 75%; font-size: var(--s-m); }
+@media (max-width: 860px) {
+  .mauer-kopf { grid-template-columns: 1fr; }
+  .mauer-fakten { grid-template-columns: 1fr; }
+  .mauer-fakten > div { border-left: 0; padding-left: 0; border-bottom: 1px solid var(--russ); padding-bottom: .9rem; }
+  .mauer-steine { gap: 2px; }
+  .mauer-anzahl { font-size: 1.125rem; }
+  .mauer-jahr .lang { display: none; }
+  .mauer-jahr .kurz { display: inline; }
+  .mauer-jahr { font-size: .875rem; }
+}
+
+/* --- Überarbeitung 2: Übungszeiten, Kacheln, 112-Band ----------------------- */
+.kasten-rot { display: block; }
+
+.kasten-rot dt i { font-style: italic; text-transform: none; letter-spacing: 0; font-weight: 500; font-stretch: 100%; color: var(--weiss); margin-left: .35rem; }
+.kasten-rot dd { font-size: 1.1875rem; }
+
+.abteilungen .kachel { position: relative; display: grid; place-items: center; aspect-ratio: 4 / 3; overflow: hidden; }
+.kachel--rot { background: var(--wehrrot); color: var(--weiss); }
+.kachel--gelb { background: var(--reflex); color: var(--russ); }
+.kachel--blau { background: var(--nachtblau); color: var(--weiss); }
+.kachel-zahl { display: grid; justify-items: center; font-size: clamp(var(--s-2xl), 5vw, var(--s-3xl)); font-stretch: 50%; font-weight: 800; line-height: .85; text-align: center; transition: transform .45s var(--weich); }
+.kachel-zahl small { font-size: var(--s-xs); font-stretch: 87.5%; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; line-height: 1.3; }
+.kachel img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: translateY(101%); transition: transform .5s var(--weich); }
+.abteilungen a:hover .kachel img, .abteilungen a:focus-visible .kachel img { transform: none; }
+.abteilungen a:hover .kachel-zahl { transform: translateY(-120%); }
+
+/* 112-Band: Absperrband läuft, die Zahl pulsiert */
+.notfall-innen { gap: 1rem 2.5rem; padding: 1.5rem var(--rand); }
+.notfall-innen b { display: inline-block; font-size: clamp(var(--s-3xl), 9vw, 7.5rem); }
+.reflexstreifen { background-size: 51px 100%; }
+.js .notfall .reflexstreifen { animation: band 2.2s linear infinite; }
+.js .notfall .reflexstreifen + .notfall-innen + .reflexstreifen { animation-direction: reverse; }
+@keyframes band { from { background-position: 0 0; } to { background-position: 51px 0; } }
+.js .notfall b { animation: puls 2.4s var(--weich) infinite; }
+@keyframes puls { 0%, 70%, 100% { transform: scale(1); } 80% { transform: scale(1.08); } 90% { transform: scale(.98); } }
+
+/* Fahrzeugfotos sind jetzt echte Fotos */
+
+/* --- Megamenü (Grund Nachtblau) ----------------------------------------------- */
+@media (min-width: 1081px) {
+  .nav-gruppe { position: static; }
+  /* Menü reicht bis zum unteren Rand: oben die nachtblaue Fläche, darunter wird die Seite schwarz-weiß
+     und dunkler (wie .lage-fokus). Maus darauf oder Klick schließt das Menü (site.js). */
+  .mega { display: none; flex-direction: column; position: absolute; left: 0; right: 0; top: 100%; min-height: calc(100dvh - var(--kopf-h)); color: var(--weiss); border-top: 4px solid var(--wehrrot); margin-top: -4px; }
+  .mega::after { content: ""; flex: 1 0 0; cursor: pointer; backdrop-filter: grayscale(1) brightness(.55); -webkit-backdrop-filter: grayscale(1) brightness(.55); }
+  .nav-schalter[aria-expanded="true"] + .mega { display: flex; }
+  .nav-schalter[aria-expanded="true"] + .mega > .mega-innen { animation: mega .3s var(--weich); }   /* nur die Fläche aufklappen, die Schwarz-Weiß-Ebene sofort */
+  @keyframes mega { from { clip-path: inset(0 -100vmax 100% -100vmax); } to { clip-path: inset(0 -100vmax 0 -100vmax); } }
+  .mega-innen { width: 100%; border-image: conic-gradient(var(--nachtblau) 0 0) fill 0 / / 0 100vmax; max-width: var(--max); margin-inline: auto; padding: 2.25rem var(--rand) 2.5rem; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 2.5rem; align-items: stretch; }
+}
+.mega-kopf { margin: 0 0 .75rem; color: var(--reflex); font-size: var(--s-xs); font-stretch: 87.5%; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.mega ul { list-style: none; padding: 0; margin: 0; border-top: 2px solid var(--weiss); }
+.mega li a { display: block; padding: .7rem 0; border-bottom: 1px solid var(--weiss); color: var(--weiss); text-decoration: none; }
+.mega li a b { display: block; font-size: 1.125rem; font-weight: 650; transition: transform .2s var(--weich); }
+.mega li a > span { display: block; font-size: .9375rem; }
+.mega li a:hover b, .mega li a[aria-current="page"] b { color: var(--reflex); transform: translateX(6px); }
+.mega-teaser { display: flex; flex-direction: column; gap: .5rem; padding: 1.5rem; text-decoration: none; transition: transform .25s var(--weich); }
+.mega-teaser:hover { transform: translateY(-4px); }
+.mega-teaser--melder { background: var(--wehrrot); color: var(--weiss); }
+.mega-teaser--melder .label { color: var(--reflex); }
+.mega-teaser--verein { background: var(--reflex); color: var(--russ); }
+.mega-teaser--verein .label { color: var(--wehrrot); }
+.mega-teaser b { font-size: 4.5rem; font-stretch: 50%; font-weight: 800; line-height: .85; font-variant-numeric: tabular-nums; }
+.mega-teaser b small { font-size: var(--s-l); font-stretch: 62.5%; margin-right: .25rem; }
+.mega-teaser-titel { font-size: 1.125rem; font-weight: 650; line-height: 1.3; }
+.mega-teaser .art-feld { margin-top: auto; }
+.mega-teaser .pfeil-link { margin-top: auto; color: var(--russ); align-self: flex-start; }
+.mega-bild { position: relative; display: block; overflow: hidden; min-height: 12rem; background: var(--russ); }
+.mega-bild img, .mega-bild picture img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s var(--weich); }
+.mega-bild:hover img { transform: scale(1.06); }
+.mega-bild > span { position: absolute; left: 0; bottom: 0; background: var(--reflex); color: var(--russ); padding: .5rem .8rem; font-stretch: 75%; font-weight: 800; text-transform: uppercase; font-size: 1.125rem; }
+.mega-bild > span i { font-style: italic; text-transform: none; font-weight: 600; font-stretch: 100%; }
+@media (max-width: 1080px) {
+  .mega { display: none; padding: 0 var(--rand) 1rem calc(var(--rand) + 1rem); }
+  .nav-schalter[aria-expanded="true"] + .mega { display: block; }
+  .mega-spalte + .mega-spalte { margin-top: 1rem; }
+  .mega-teaser, .mega-bild { display: none; }
+}
+
+.bildreihe { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.bildreihe figure { margin: 0; overflow: hidden; }
+.bildreihe img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+@media (max-width: 760px) { .bildreihe { grid-template-columns: 1fr; } }
+
+/* --- Einsatz-Detail (neu) ---------------------------------------------------------- */
+.ek { background: var(--art); color: var(--weiss); padding-top: clamp(2.5rem, 5vw, 4rem); }
+.ek-innen { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 1.5rem clamp(2rem, 4vw, 3.5rem); align-items: end; padding-bottom: 2rem; }
+.ek-uhr .label { display: block; color: var(--weiss); }
+.ek-uhr .label a { text-decoration: none; }
+.ek-uhr .label a:hover { text-decoration: underline; }
+.ek-uhr b { display: block; font-size: clamp(5rem, 11vw, 9rem); font-stretch: 50%; font-weight: 800; line-height: .82; font-variant-numeric: tabular-nums; margin: .5rem 0 .4rem; }
+.ek-datum { font-size: 1.125rem; font-weight: 650; white-space: nowrap; }
+.ek-titel { border-left: 4px solid var(--weiss); padding-left: clamp(1.25rem, 3vw, 2.5rem); }
+.ek-art { display: inline-block; background: var(--reflex); color: var(--russ); padding: .35rem .65rem; font-size: var(--s-xs); font-stretch: 87.5%; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; margin-bottom: .9rem; }
+.ek-titel h1 { font-size: clamp(var(--s-xl), 5vw, 4.25rem); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: .95; text-wrap: balance; overflow-wrap: break-word; hyphens: auto; }
+
+.ek-fakten { background: var(--nachtblau); color: var(--weiss); }
+.ek-fakten dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); margin-block: 0; padding-block: 1.25rem; gap: 1rem 2rem; }
+.ek-fakten .breit { grid-column: span 2; }
+.ek-fakten dt { color: var(--reflex); }
+.ek-fakten dd { margin: .3rem 0 0; font-size: 1.25rem; font-weight: 650; line-height: 1.3; }
+.ek-raster { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: clamp(2rem, 5vw, 4.5rem); }
+
+.ek-seite h2 { margin: 0 0 .75rem; color: var(--wehrrot); }
+.ek-seite h2 + ul { margin-bottom: 2.25rem; }
+.ek-fahrzeuge { list-style: none; padding: 0; display: grid; gap: .75rem; }
+.ek-fahrzeuge li { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; align-items: center; background: var(--kalk); }
+.ek-fahrzeuge img, .ek-fz-platz { width: 7.5rem; aspect-ratio: 4 / 3; object-fit: cover; }
+.ek-fz-platz { display: grid; place-items: center; background: var(--nachtblau); color: var(--weiss); font-stretch: 62.5%; font-weight: 800; font-size: var(--s-l); }
+.ek-fahrzeuge b { display: block; font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; line-height: 1; }
+.ek-fahrzeuge span { display: block; font-size: 1rem; color: var(--wehrrot); font-weight: 650; }
+.ek-kraefte { list-style: none; padding: 0; border-top: 3px solid var(--russ); }
+.ek-kraefte li { padding: .6rem 0; border-bottom: 1px solid var(--russ); font-weight: 600; font-size: 1.0625rem; }
+.ek-blaettern { display: grid; grid-template-columns: 1fr 1fr; }
+.ek-blaettern a { display: flex; flex-direction: column; gap: .3rem; padding: 2rem var(--rand); text-decoration: none; transition: background-color .2s; }
+.ek-blaettern b { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+.ek-blaettern a > span:last-child { font-size: 1.125rem; font-weight: 650; }
+.ek-zurueck { background: var(--kalk); }
+.ek-zurueck:hover { background: var(--nachtblau); color: var(--weiss); }
+.ek-vor { background: var(--wehrrot); color: var(--weiss); text-align: right; align-items: flex-end; }
+.ek-vor .label { color: var(--reflex); }
+.ek-vor:hover { background: var(--nachtblau); }
+.melderkarten { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.melderkarten a { display: flex; flex-direction: column; gap: .35rem; height: 100%; padding: 1.5rem; background: var(--weiss); border-top: 8px solid var(--art); text-decoration: none; transition: transform .2s var(--weich); }
+.melderkarten a:hover { transform: translateY(-4px); }
+.melderkarten b { font-size: var(--s-2xl); font-stretch: 50%; font-weight: 800; line-height: .9; font-variant-numeric: tabular-nums; }
+.mk-titel { font-size: 1.1875rem; font-weight: 650; line-height: 1.25; }
+@media (max-width: 960px) {
+  .ek-innen { grid-template-columns: 1fr auto; }
+  .ek-titel { grid-column: 1 / -1; grid-row: 2; border-left: 0; padding-left: 0; border-top: 3px solid var(--weiss); padding-top: 1rem; }
+  .ek-raster { grid-template-columns: 1fr; }
+  .melderkarten { grid-template-columns: 1fr; }
+  .ek-fakten .breit { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  .ek-blaettern { grid-template-columns: 1fr; }
+  .ek-vor { text-align: left; align-items: flex-start; }
+}
+.ek-fahrzeuge .ek-fz-platz { color: var(--weiss); font-size: var(--s-l); font-weight: 800; font-stretch: 62.5%; display: grid; }
+
+/* --- Einsatzarchiv (neu) ----------------------------------------------------------- */
+.jahreskarten { grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.25rem; }
+.jahreskarten a { display: flex; flex-direction: column; gap: 1rem; height: 100%; background: var(--kalk); }
+.jahreskarten a:hover { background: var(--weiss); outline: 3px solid var(--russ); outline-offset: -3px; }
+.jk-kopf { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; }
+.jk-zahl { font-weight: 650; white-space: nowrap; }
+.jk-zahl b { font-size: var(--s-xl); font-stretch: 50%; font-weight: 800; color: var(--wehrrot); margin-right: .2rem; }
+.jk-steine { display: flex; flex-wrap: wrap; gap: 3px; }
+.jk-steine i { width: 12px; height: 12px; }
+.jk-arten { display: grid; gap: .2rem; border-top: 2px solid var(--russ); padding-top: .75rem; }
+.jk-arten span { display: flex; align-items: center; gap: .5rem; white-space: nowrap; font-size: 1rem; }
+.jk-arten i { width: .8rem; height: .8rem; flex: none; }
+.jk-arten b { font-variant-numeric: tabular-nums; min-width: 1.4rem; }
+.zwei-grafiken { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(2.5rem, 6vw, 5rem); }
+.zwei-grafiken .h2 { margin: .5rem 0 1rem; }
+.stunden { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(24, minmax(0, 1fr)); gap: 3px; height: 15rem; align-items: end; margin-top: 2rem; border-bottom: 3px solid var(--russ); }
+.stunden li { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; }
+.stunden i { display: block; height: calc(100% * var(--h)); min-height: 2px; background: var(--nachtblau); transform-origin: bottom; }
+.stunden li.tag i { background: var(--wehrrot); }
+.stunden span[class=""], .stunden li > span:not(.visually-hidden) { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); padding-top: .4rem; font-size: .875rem; font-weight: 650; }
+.js .einblenden .stunden i { transform: scaleY(0); transition: transform .8s var(--weich); }
+.js .einblenden.ist-da .stunden i { transform: none; }
+.legende-zeit { display: flex; gap: 1.5rem; margin-top: 2.5rem; font-size: 1rem; }
+.legende-zeit span { display: flex; align-items: center; gap: .5rem; }
+.legende-zeit i { width: 1rem; height: 1rem; background: var(--nachtblau); }
+.legende-zeit i.tag { background: var(--wehrrot); }
+.orte { list-style: none; padding: 0; margin-top: 1.5rem; display: grid; gap: .6rem; }
+.orte li { display: grid; grid-template-columns: minmax(0, 1fr) 30% 2.5rem; gap: 1rem; align-items: center; }
+.ort-name { font-weight: 650; line-height: 1.25; }   /* nichts abkürzen: lange Orte dürfen umbrechen */
+.ort-balken { height: 1rem; background: var(--weiss); }
+.ort-balken i { display: block; height: 100%; background: var(--nachtblau); }
+.orte b { text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 960px) { .zwei-grafiken { grid-template-columns: 1fr; } }
+.leute b, .leute .grad { overflow-wrap: anywhere; hyphens: auto; }
+.ansprech + .ansprech { margin-top: 1rem; }
+
+picture { display: contents; }
+.seitenkopf--bild > picture > img, .seitenkopf--bild > img { width: 100%; height: clamp(16rem, 42vw, 32rem); object-fit: cover; animation: kopfbild 1.4s var(--weich) both; }
+
+/* Mannschaft: Gruppen deutlich trennen, Dienstgrad kleiner */
+.leute-gruppe + .leute-gruppe { margin-top: clamp(3.5rem, 7vw, 5.5rem); padding-top: 2.5rem; border-top: 3px solid var(--russ); }
+.leute-gruppe > h2 { margin-bottom: 1.75rem; }
+.leute .grad { font-size: .875rem; margin-top: .15rem; }
+.leute .funktion { font-size: .8125rem; }
+
+/* --- Ansprechpartner, Personenraster (wiederhergestellt) ------------------------ */
+.ansprech { display: grid; grid-template-columns: 9rem 1fr; gap: 1.25rem; background: var(--nachtblau); color: var(--weiss); border-top: 6px solid var(--reflex); }
+.ansprech img { width: 9rem; height: 100%; min-height: 9rem; object-fit: cover; }
+.ansprech > div { padding: 1.25rem 1.25rem 1.25rem 0; display: flex; flex-direction: column; gap: .2rem; }
+.ansprech .label { color: var(--reflex); }
+.ansprech b { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; margin-top: .2rem; }
+.ansprech .btn { margin-top: .9rem; align-self: flex-start; }
+.kasten + .ansprech, .bildversatz + .ansprech { margin-top: 2.25rem; }
+/* Übungsabend der Jugendfeuerwehr: Wochentag-Kachel wie in der Einsatzliste, Zeit groß, Ort und Alter mit Symbol */
+.treff { margin-top: 2.25rem; background: var(--kalk); border-top: 6px solid var(--wehrrot); }
+.treff-kopf { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 1.25rem; padding: 1.5rem 1.75rem 1.25rem; }
+.treff-tag { display: grid; justify-items: center; align-content: center; width: 6rem; min-height: 5.5rem; padding: .5rem; text-align: center; background: var(--nachtblau); color: var(--weiss); }
+.treff-tag b { font-size: var(--s-xl); font-stretch: 50%; font-weight: 800; line-height: .85; text-transform: uppercase; }
+.treff-tag span { font-size: .6875rem; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; margin-top: .3rem; }
+.treff .label { color: var(--wehrrot); margin: 0 0 .3rem; }
+.treff-zeit { margin: 0; font-size: var(--s-xl); font-stretch: 50%; font-weight: 800; line-height: .9; font-variant-numeric: tabular-nums; }
+.treff-zeit small { font-size: var(--s-m); font-stretch: 62.5%; text-transform: uppercase; line-height: 1; }
+.treff-zeit { white-space: nowrap; }
+.treff-titel { padding: 1.5rem 1.75rem .5rem; }
+.treff-titel + .treff-gruppe { border-top: 0; padding-top: .75rem; }
+.treff-titel .label { margin-bottom: .4rem; }
+.treff-titel h3 { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; }
+.treff-gruppe { align-items: start; row-gap: .6rem; margin: 0 1.75rem; padding: 1.25rem 0; border-top: 1px solid var(--russ); }
+.treff-gruppe .label { display: flex; flex-wrap: wrap; gap: 0 .4rem; }
+.treff-gruppe .label i { font-style: normal; text-transform: none; letter-spacing: 0; font-weight: 600; font-stretch: 100%; color: var(--russ); }
+.treff-mail { grid-column: 2; justify-self: start; display: inline-flex; align-items: center; gap: .45rem; font-size: var(--s-xs); font-stretch: 87.5%; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--wehrrot); text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.treff-mail .ico { width: 1.125rem; height: 1.125rem; flex: none; }
+.treff-mail:hover { color: var(--russ); }
+.treff-gruppe .treff-tag { grid-row: span 2; }
+.treff-daten { margin: 0; padding: 0 1.75rem; }
+.treff-daten > div { display: grid; grid-template-columns: 1.5rem 1fr; gap: .9rem; padding: 1rem 0; border-top: 1px solid var(--russ); }
+.treff-daten dt { color: var(--wehrrot); padding-top: .1rem; }
+.treff-daten dt .ico { width: 1.5rem; height: 1.5rem; }
+.treff-daten dd { margin: 0; line-height: 1.4; }
+.treff-daten dd b { display: block; font-weight: 700; }
+.treff-daten .pfeil-link { display: flex; width: fit-content; margin-top: .5rem; font-size: var(--s-xs); }
+.treff-fuss { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1rem; padding: 1rem 1.75rem; background: var(--nachtblau); color: var(--weiss); }
+.treff-fuss p { margin: 0; font-weight: 700; font-stretch: 87.5%; font-size: clamp(.9375rem, 3.9vw, 1.0625rem); line-height: 1.3; white-space: nowrap; }
+@media (max-width: 400px) {
+  .treff-kopf { gap: 1rem; padding: 1.25rem 1.25rem 1rem; }
+  .treff-daten, .treff-fuss, .treff-titel { padding-left: 1.25rem; padding-right: 1.25rem; }
+  .treff-gruppe { margin: 0 1.25rem; padding: 1rem 0; }
+  .treff-tag { width: 5.25rem; min-height: 5rem; padding: .5rem .4rem; }
+  .treff-tag span { font-size: .625rem; }
+  .treff-mail { grid-column: 1 / -1; }
+  .treff-gruppe .treff-tag { grid-row: auto; }
+  .treff-zeit { font-size: var(--s-l); }
+}
+.leute { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.5rem 1.5rem; }
+@media (max-width: 960px) { .leute { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .leute { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1rem; } .leute b { font-size: 1.125rem; } }
+
+/* --- Technik: Fahrzeugbühnen ------------------------------------------------------ */
+.fz + .fz { margin-top: clamp(3rem, 6vw, 5rem); }
+.fz:first-of-type { margin-top: clamp(3rem, 6vw, 5rem); }
+
+.fz-lang { font-weight: 650; font-size: 1.125rem; }
+
+.fz-beladung { background: var(--kalk); border-top: 6px solid var(--wehrrot); padding: 1.5rem; }
+.fz-beladung .label { color: var(--wehrrot); }
+.fz-beladung ul { list-style: none; padding: 0; margin: .9rem 0 0; display: flex; flex-wrap: wrap; gap: .5rem; }
+.fz-beladung li { background: var(--weiss); border: 2px solid var(--russ); padding: .35rem .7rem; font-weight: 650; }
+
+/* --- Einsatz-Detail, Runde 3 ------------------------------------------------------ */
+.ek { background: var(--art); color: var(--weiss); padding-top: clamp(2rem, 4vw, 3rem); }
+.ek-pfad { margin: 0 0 1.5rem; color: var(--weiss); }
+.ek-pfad a { text-decoration: none; border-bottom: 2px solid var(--weiss); }
+.ek-pfad a:hover { color: var(--reflex); border-color: var(--reflex); }
+.ek-innen { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.5rem 3rem; align-items: end; padding-bottom: 2rem; }
+.ek-titel { border: 0; padding: 0; }
+.ek-titel h1 { font-size: clamp(var(--s-2xl), 8vw, 6.5rem); line-height: .88; text-wrap: balance; hyphens: manual; overflow-wrap: normal; }
+.ek-datum { margin: 1rem 0 0; font-size: 1.25rem; font-weight: 650; }
+.ek-uhr { margin: 0; display: grid; justify-items: end; text-align: right; background: var(--nachtblau); padding: 1.1rem 1.5rem 1.25rem; }
+.ek-uhr .label { color: var(--reflex); }
+.ek-uhr > b { font-size: clamp(4.5rem, 10vw, 8rem); font-stretch: 50%; font-weight: 800; line-height: .82; font-variant-numeric: tabular-nums; margin: .3rem 0 .5rem; }
+.ek-uhr-nr { font-weight: 650; }
+.ek-uhr-nr b { font-size: var(--s-l); font-stretch: 50%; font-weight: 800; }
+.ek-jahr { display: flex; align-items: center; gap: 1.25rem; padding: 1.1rem 0 1.5rem; border-top: 2px solid var(--weiss); }
+.ek-jahr .label { white-space: nowrap; }
+.ek-jahr ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.ek-jahr a { display: block; width: 14px; height: 22px; background: var(--weiss); transition: transform .15s; }
+.ek-jahr a:hover { transform: scaleY(1.3); background: var(--reflex); }
+.ek-jahr a.ist { width: 22px; height: 30px; background: var(--reflex); outline: 3px solid var(--russ); }
+.ek-fakten dl { grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 0; padding-block: 0; }
+.ek-fakten dl > div { position: relative; padding: 1.4rem 1.5rem 1.4rem 3.75rem; border-left: 1px solid var(--weiss); }
+.ek-fakten dl > div:first-child { border-left: 0; }
+.ek-ico { position: absolute; left: 1.25rem; top: 1.4rem; width: 1.6rem; height: 1.6rem; color: var(--reflex); }
+.ek-fakten dd { font-size: 1.25rem; }
+.ek-zwischen { color: var(--wehrrot); margin: 0 0 1rem; padding-bottom: .6rem; border-bottom: 3px solid var(--russ); }
+
+.ek-abbinder { margin-top: 2.5rem; padding: 1.25rem 1.5rem; background: var(--kalk); border-left: 8px solid var(--art, var(--wehrrot)); }
+.ek-seite .ek-zwischen + ul { margin-bottom: 2.5rem; }
+.ek-fahrzeuge { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.ek-fahrzeuge li { display: flex; flex-direction: column; gap: .15rem; background: none; }
+.ek-fahrzeuge img, .ek-fahrzeuge .ek-fz-platz { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; margin-bottom: .6rem; }
+.ek-fahrzeuge .ek-fz-platz { display: grid; place-items: center; background: var(--nachtblau); color: var(--weiss); font-size: var(--s-xl); }
+.ek-fahrzeuge b { font-size: var(--s-l); }
+.ek-fahrzeuge span { font-size: .9375rem; }
+.ek-kraefte { display: flex; flex-wrap: wrap; gap: .5rem; border: 0; }
+.ek-kraefte li { padding: .45rem .8rem; border: 2px solid var(--russ); background: var(--weiss); font-size: 1rem; }
+.ek-blaettern a { padding: 2rem var(--rand); }
+.ek-blaettern b { font-size: var(--s-2xl); font-stretch: 50%; }
+.ek-vor { padding-right: calc(var(--rand) + 1rem) !important; }
+@media (max-width: 960px) {
+  .ek-innen { grid-template-columns: 1fr; }
+  .ek-uhr { justify-items: start; text-align: left; justify-self: start; }
+  .ek-jahr { flex-direction: column; align-items: flex-start; }
+}
+@media (max-width: 600px) { .ek-fakten dl > div { border-left: 0; border-top: 1px solid var(--weiss); } }
+
+/* Schnellleiste nur, wenn rechts neben dem Inhalt Platz ist */
+@media (min-width: 761px) and (max-width: 1599px) { .schnell { display: none; } }
+@media (min-width: 1600px) { .schnell { display: flex; } }
+.ek-uhr-nr { white-space: nowrap; }
+.ek-uhr-nr b { display: inline; margin: 0 .1rem; font-size: var(--s-l); line-height: 1; }
+.ek-fahrzeuge li { align-items: flex-start; text-align: left; }
+.leute .funktion { overflow-wrap: anywhere; hyphens: auto; letter-spacing: .03em; }
+.h1, .h2, .display, .ek-titel h1 { hyphens: auto; overflow-wrap: break-word; }
+
+/* Slider: nur aktives und nächstes Bild sind im Layout, nur die werden geladen (loading=lazy). */
+.js .folie { display: none; }
+.js .folie.ist-aktiv, .js .folie.bereit { display: block; }
+picture > source { display: none; }
+
+/* --- Runde 4 ------------------------------------------------------------------- */
+.js .notfall .reflexstreifen, .js .notfall b { animation: none !important; }
+@media (min-width: 1600px) {
+  .ek-vor { padding-right: max(var(--rand), calc((100vw - var(--max)) / 2 + var(--rand))) !important; }
+  .ek-zurueck { padding-left: max(var(--rand), calc((100vw - var(--max)) / 2 + var(--rand))) !important; }
+}
+.ansprech { grid-template-columns: 8rem 1fr; }
+.ansprech img { width: 8rem; }
+.ansprech > div > span:not(.label) { text-wrap: balance; }
+.mega li a b { white-space: nowrap; }
+.bericht p { font-size: 1.1875rem; line-height: 1.7; font-weight: 400; }
+.ek-jahr li { position: relative; }
+.ek-jahr a[data-info]:hover::after, .ek-jahr a[data-info]:focus-visible::after {
+  content: attr(data-info); position: absolute; left: 50%; bottom: calc(100% + 10px); transform: translateX(-50%);
+  background: var(--nachtblau); color: var(--weiss); padding: .45rem .7rem; white-space: nowrap; z-index: 20;
+  font-size: .9375rem; font-weight: 600; pointer-events: none; border-top: 3px solid var(--reflex);
+}
+.ek-jahr li:nth-last-child(-n+4) a[data-info]:hover::after { left: auto; right: -6px; transform: none; }
+.ek-jahr li:nth-child(-n+4) a[data-info]:hover::after { left: -6px; transform: none; }
+
+/* --- Einsatzliste (Jahr) -------------------------------------------------------- */
+.seitenkopf--bild { background: var(--weiss); }
+.ejk { background: var(--nachtblau); color: var(--weiss); padding-top: clamp(2rem, 4vw, 3rem); }
+.ejk-pfad { margin: 0 0 1rem; color: var(--reflex); }
+.ejk-pfad a { color: var(--weiss); }
+.ejk-innen { display: flex; justify-content: space-between; align-items: flex-end; gap: 1.5rem 3rem; flex-wrap: wrap; }
+.ejk h1 { font-size: clamp(4.5rem, 13vw, 10rem); font-stretch: 50%; font-weight: 800; line-height: .8; text-transform: uppercase; margin: 0; }
+.ejk h1 span { display: block; font-size: var(--s-l); font-stretch: 62.5%; line-height: 1; color: var(--reflex); margin-bottom: .4rem; }
+.ejk-zahl { display: flex; align-items: flex-end; gap: .75rem; }
+.ejk-zahl b { font-size: clamp(4rem, 10vw, 8rem); font-stretch: 50%; font-weight: 800; line-height: .8; color: var(--reflex); font-variant-numeric: tabular-nums; }
+.ejk-zahl span { font-size: var(--s-m); font-stretch: 75%; font-weight: 700; text-transform: uppercase; line-height: 1; padding-bottom: .3rem; }
+.ejk-arten { list-style: none; padding: 0; margin: 2rem 0 0; display: flex; gap: 3px; }
+.ejk-arten li { flex-basis: 0; min-width: max-content;   /* Name immer ganz lesbar, Rest der Breite nach Anzahl */ background: var(--art); padding: .7rem .9rem; display: flex; align-items: baseline; gap: .5rem; border-top: 4px solid var(--weiss); }
+.ejk-arten b { font-size: var(--s-l); font-stretch: 50%; font-weight: 800; line-height: 1; }
+.ejk-arten span { font-size: .9375rem; font-weight: 650; line-height: 1.2; }
+.ejk-jahre { background: var(--nachtblau); margin-top: 2rem; }
+.ejk-jahre .wrap { display: flex; overflow-x: auto; scrollbar-width: thin; }
+.ejk-jahre a { flex: none; display: block; padding: .9rem 1.15rem; color: var(--weiss); text-decoration: none; font-stretch: 75%; font-weight: 750; font-size: var(--s-m); font-variant-numeric: tabular-nums; border-bottom: 5px solid var(--russ); }
+.ejk-jahre a:hover { background: var(--nachtblau); }
+.ejk-jahre a[aria-current="page"] { color: var(--reflex); border-bottom-color: var(--reflex); }
+.emonat { margin-top: 2.5rem; }
+.emonat > h2 { display: flex; align-items: baseline; gap: 1rem; font-size: var(--s-xl); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; padding-bottom: .6rem; border-bottom: 3px solid var(--russ); margin-bottom: .75rem; }
+.emonat > h2 span { font-size: 1rem; font-stretch: 87.5%; font-weight: 650; color: var(--wehrrot); text-transform: none; }
+.eliste { list-style: none; padding: 0; display: grid; gap: .6rem; }
+.eliste a { display: grid; grid-template-columns: 4.5rem 5.5rem minmax(0, 1fr) auto; gap: 1.25rem; align-items: center; padding: .9rem 1.25rem .9rem 0; background: var(--kalk); border-left: 10px solid var(--art); text-decoration: none; transition: background-color .15s, transform .2s var(--weich); }
+.eliste a:hover { background: var(--nachtblau); color: var(--weiss); transform: translateX(4px); }
+.eliste a:hover .el-art { color: var(--reflex); }
+.el-tag { display: grid; justify-items: center; }
+.el-tag b { font-size: var(--s-xl); font-stretch: 50%; font-weight: 800; line-height: .85; font-variant-numeric: tabular-nums; }
+.el-tag span { font-size: .875rem; font-weight: 700; text-transform: uppercase; }
+.el-zeit { font-size: var(--s-l); font-stretch: 50%; font-weight: 800; font-variant-numeric: tabular-nums; }
+.el-text { display: grid; gap: .1rem; min-width: 0; }
+.el-art { font-size: .875rem; font-stretch: 87.5%; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--art); }
+.el-titel { font-size: 1.25rem; font-weight: 650; line-height: 1.25; }
+.el-ort { font-size: 1rem; }
+.eliste .ico { width: 1.5rem; height: 1.5rem; color: var(--wehrrot); }
+.eliste a:hover .ico { color: var(--reflex); }
+@media (max-width: 700px) {
+  .eliste a { grid-template-columns: 3.5rem minmax(0, 1fr); gap: .25rem .9rem; padding-right: 1rem; }
+  .el-zeit { grid-column: 2; grid-row: 1; font-size: var(--s-m); }
+  .el-tag { grid-row: span 2; }
+  .el-text { grid-column: 2; }
+  .eliste .ico { display: none; }
+  .ejk-arten { flex-wrap: wrap; }
+  .ejk-arten li { flex: 1 1 40%; }
+}
+.ejk-arten li { border: 2px solid var(--weiss); }
+
+/* --- Technik (zweispaltig) ---------------------------------------------------------- */
+.fahrzeug { align-items: start; }
+.fz-funk { color: var(--wehrrot); }
+.fz-lang { font-size: 1.125rem; font-weight: 650; margin: 0 0 1.25rem; }
+.fz-werte { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); background: var(--nachtblau); color: var(--weiss); }
+.fz-werte li { padding: .8rem 1rem; border-left: 2px solid var(--weiss); }
+.fz-werte li:first-child { border-left: 0; }
+.fz-werte b { display: block; font-size: var(--s-xl); font-stretch: 50%; font-weight: 800; line-height: .9; color: var(--reflex); font-variant-numeric: tabular-nums; }
+.fz-werte span { font-size: .8125rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; }
+.fahrzeug .fz-beladung { margin-top: 1.5rem; }
+.fz-platz { display: grid; place-content: center; text-align: center; aspect-ratio: 4 / 3; background: var(--nachtblau); color: var(--weiss); font-size: clamp(var(--s-3xl), 8vw, 7rem); font-stretch: 50%; font-weight: 800; line-height: .9; }
+.fz-platz small { font-size: var(--s-xs); font-stretch: 87.5%; letter-spacing: .08em; text-transform: uppercase; color: var(--reflex); margin-top: .5rem; }
+.fahrzeug--ausser .fz-funk { color: var(--art-fehl); }
+
+/* --- Satzung ----------------------------------------------------------------- */
+.satzung-toc { position: sticky; top: calc(var(--kopf-h) + 1.5rem); background: var(--nachtblau); color: var(--weiss); padding: 1.5rem; border-top: 6px solid var(--reflex); max-height: calc(100vh - var(--kopf-h) - 3rem); overflow-y: auto; }
+.satzung-toc .label { color: var(--reflex); display: block; margin-bottom: .75rem; }
+.satzung-toc ol { list-style: none; padding: 0; margin: 0 0 1.25rem; }
+.satzung-toc a { display: grid; grid-template-columns: 3rem 1fr; gap: .5rem; padding: .4rem .5rem; color: var(--weiss); text-decoration: none; border-left: 4px solid var(--nachtblau); }
+.satzung-toc a b { font-stretch: 62.5%; font-weight: 800; font-size: 1.125rem; color: var(--reflex); }
+.satzung-toc a:hover, .satzung-toc a[aria-current] { background: var(--weiss); color: var(--russ); border-left-color: var(--wehrrot); }
+.satzung-toc a:hover b, .satzung-toc a[aria-current] b { color: var(--wehrrot); }
+.para { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 1.5rem; padding: 2rem 0; border-top: 3px solid var(--russ); scroll-margin-top: calc(var(--kopf-h) + 1rem); }
+.para:first-child { border-top: 0; padding-top: 0; }
+.para-nr { font-size: clamp(var(--s-2xl), 6vw, 5rem); font-stretch: 50%; font-weight: 800; line-height: .85; color: var(--wehrrot); }
+.para .text h2 { margin-top: 0; }
+@media (max-width: 960px) { .satzung-toc { position: static; max-height: none; } }
+@media (max-width: 600px) { .para { grid-template-columns: 1fr; gap: .5rem; } }
+.fz-werte span { white-space: nowrap; font-size: .75rem; }
+
+/* --- Ladezeit ---------------------------------------------------------------------- */
+.seitenkopf--bild > img, .seitenkopf--bild > picture > img, .seitenkopf--bild .seitenkopf-feld { animation: none !important; }
+/* Jahresleiste im Einsatz: Zielgröße 24 px (WCAG 2.5.8) */
+.ek-jahr ol { gap: 4px; }
+.ek-jahr a { width: 20px; height: 26px; }
+.ek-jahr a.ist { width: 20px; height: 34px; }
+
+/* --- Kopfzonen mit durchscheinendem Kategoriefoto (nur das Bild ist transparent, Schrift 100 %) --- */
+.seitenkopf--dunkel, .ejk, .ek { position: relative; isolation: isolate; overflow: hidden; }
+.kopfbild { position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.kopfbild img { width: 100%; height: 100%; object-fit: cover; object-position: center 45%; mix-blend-mode: luminosity; opacity: .28; }
+.kopfbild--verein img { object-position: center 60%; }
+.kopfbild--jugend img { object-position: center 40%; }
+.ek .kopfbild img { opacity: .22; }
+.seitenkopf--dunkel { padding: clamp(3.5rem, 7vw, 5.5rem) 0 clamp(2.5rem, 5vw, 3.5rem); }
+.seitenkopf--dunkel .h1 { color: var(--weiss); }
+.seitenkopf--dunkel .lead { max-width: 52rem; }
+.ejk { padding-top: clamp(2.5rem, 5vw, 4rem); }
+.ejk-jahre { position: relative; }
+
+/* Einsatzzeilen: Datumsblock in der Farbe der Einsatzart */
+.eliste a { grid-template-columns: 5.5rem 5.5rem minmax(0, 1fr) auto; padding: 0 1.25rem 0 0; border-left: 0; min-height: 5.25rem; }
+.el-tag { align-self: stretch; align-content: center; background: var(--art); color: var(--weiss); }
+.el-tag b { font-size: var(--s-2xl); }
+.el-zeit { font-size: var(--s-xl); }
+.el-art { color: var(--wehrrot); }
+.eliste a:hover .el-tag { background: var(--wehrrot); }
+@media (max-width: 700px) { .eliste a { grid-template-columns: 4.25rem minmax(0, 1fr); padding: 0 1rem 0 0; } .el-tag b { font-size: var(--s-xl); } .el-text, .el-zeit { padding-left: .25rem; } .el-text { padding-bottom: .75rem; } .el-zeit { padding-top: .75rem; } }
+
+.text ol { padding-left: 1.6rem; margin: 0 0 1em; }
+.text ol li { margin-bottom: .4rem; padding-left: .25rem; }
+.text ol li::marker { color: var(--wehrrot); font-weight: 700; }
+.bericht strong { font-weight: 700; }
+
+/* --- Dienstgrad-Legende --------------------------------------------------------- */
+.dg-intro { margin: 0; max-width: 34rem; }
+.dg-reihe { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 1.5rem; padding: 1.5rem 0; border-top: 3px solid var(--russ); align-items: center; }
+.dg-stufe { margin: 0; }
+.dg-stufe b { display: block; font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; }
+.dg-stufe span { font-size: .9375rem; font-weight: 650; color: var(--wehrrot); }
+.dg-karten { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.dg-karten li { background: var(--weiss); display: grid; grid-template-rows: auto auto auto; }
+.dg-abz { display: grid; place-items: center; height: 7.5rem; background: var(--nachtblau); }
+.dg-abz .abzeichen { width: 6.5rem; height: auto; }
+.dg-karten b { padding: .8rem 1rem 0; font-size: 1rem; overflow-wrap: anywhere; hyphens: auto; }
+.dg-zahl { padding: .15rem 1rem .9rem; font-size: .875rem; font-weight: 700; color: var(--wehrrot); white-space: nowrap; }
+.dg-leer .dg-zahl { color: var(--russ); font-weight: 500; }
+@media (max-width: 960px) { .dg-reihe { grid-template-columns: 1fr; } }
+@media (max-width: 640px) {
+  .dg-karten { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+  .dg-karten b { font-size: .875rem; padding: .7rem .7rem 0; }
+  .dg-zahl { padding: .1rem .7rem .8rem; }
+  .dg-abz { height: 6rem; }
+}
+
+/* --- Blau statt Schwarz: Abgrenzung, wo Blau auf Blau trifft ---------------------- */
+.ek-uhr { outline: 3px solid var(--weiss); outline-offset: -3px; }
+.ejk-jahre { border-top: 2px solid var(--weiss); }
+.ek-jahr a[data-info]:hover::after, .ek-jahr a[data-info]:focus-visible::after { background: var(--reflex); color: var(--russ); border-top: 0; }
+.ticker-kopf { border-right: 2px solid var(--weiss); }
+/* Technik-Kennzahlen: Zellen nach Inhalt, mehr Luft zum Rand */
+.fz-werte { display: flex; flex-wrap: wrap; gap: 2px; background: var(--weiss); }
+.fz-werte li { flex: 1 1 auto; padding: 1rem 1.4rem 1.1rem; border-left: 0; background: var(--nachtblau); }
+
+.el-fotos { display: inline-flex; align-items: center; gap: .3rem; margin-left: .5rem; padding: .1rem .5rem; background: var(--nachtblau); color: var(--weiss); font-size: .875rem; font-weight: 700; vertical-align: 2px; }
+.el-fotos .ico { width: 1rem; height: 1rem; }
+
+.eliste .el-fotos .ico, .eliste a:hover .el-fotos .ico { color: var(--weiss); width: 1rem; height: 1rem; }
+
+/* Einsatzkopf: Titel reserviert immer zwei Zeilen, damit der Kopf beim Blättern nicht springt */
+.ek-titel h1 { display: flex; flex-direction: column; justify-content: flex-end; min-height: 1.76em; }
+
+/* --- Mobil-Feinschliff ------------------------------------------------------------ */
+.ganz { white-space: nowrap; }
+.melder-art { white-space: nowrap; }
+@media (max-width: 700px) {
+  /* Startseite: Wischer nicht hinter dem Zähler durchlaufen lassen */
+  .buehne-stand { background: var(--wehrrot); }
+  /* Einsatzliste: Arten-Kacheln doppeln die Filter → weg; Filter als eine wischbare Zeile */
+  .ejk-arten { display: none; }
+  .filter { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: calc(-1 * var(--rand)); padding-inline: var(--rand); }
+  .filter::-webkit-scrollbar { display: none; }
+  .filter a { flex: none; white-space: nowrap; }
+  /* Einsatzliste: Uhrzeit oben rechts statt eigener Zeile */
+  .eliste a { position: relative; min-height: 0; }
+  .el-zeit { position: absolute; top: .7rem; right: 1rem; padding: 0; font-size: 1.5rem; line-height: 1; }
+  .el-text { padding-block: .75rem; }
+  .el-art { padding-right: 3.75rem; }
+  /* Einsatzbericht: Titel zuerst, Uhr als schmale Leiste */
+  .ek-innen { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding-bottom: 1.5rem; }
+  .ek-titel { order: 1; }
+  .ek-titel h1 { min-height: 0; }
+  .ek-uhr { order: 2; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: flex-start; gap: .35rem 1rem; text-align: left; padding: .8rem 1rem; }
+  .ek-uhr > b { font-size: 3rem; margin: 0; }
+  .ek-pfad { margin-bottom: 1rem; }
+  .ek-jahr { flex-direction: column; align-items: stretch; gap: .6rem; padding: .9rem 0 1.1rem; }
+  .ek-jahr ol { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-block: 6px; margin-inline: calc(-1 * var(--rand)); padding-inline: var(--rand); }
+  .ek-jahr ol::-webkit-scrollbar { display: none; }
+  .ek-jahr li { flex: none; }
+  .ek-jahr a { width: 24px; height: 30px; }
+  .ek-jahr a.ist { width: 24px; height: 36px; }
+  .ek-fakten dl > div { padding: 1rem 1rem 1rem 3.25rem; border-left: 0; border-top: 1px solid var(--weiss); }
+  .ek-fakten dl > div:first-child { border-top: 0; }
+  .ek-ico { left: 1rem; top: 1rem; width: 1.4rem; height: 1.4rem; }
+  .ek-fakten dd { font-size: 1.125rem; }
+  /* Fahrzeuge: Bild links, Name und Funkrufname rechts — nichts bricht */
+  .ek-fahrzeuge { grid-template-columns: 1fr; }
+  .ek-fahrzeuge li { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); column-gap: 1rem; align-items: center; }
+  .ek-fahrzeuge img, .ek-fahrzeuge .ek-fz-platz { grid-row: span 2; margin: 0; font-size: var(--s-l); }
+  .ek-fahrzeuge b { align-self: end; }
+  .ek-fahrzeuge span { align-self: start; white-space: nowrap; }
+}
+@media (max-width: 700px) {
+  .schritte li { grid-template-columns: 2.25rem 1fr; gap: .75rem; }
+  .fz-werte li { flex: 1 1 40%; }
+  .leute b { font-size: 1.0625rem; }
+}
+@media (max-width: 1080px) {
+  /* Offenes Menü füllt den Bildschirm, die Schnellleiste verschwindet solange */
+  .kopf nav[data-offen] { height: calc(100dvh - var(--kopf-h)); max-height: none; }
+  body:has(.kopf nav[data-offen]) .schnell { display: none; }
+}
+@media (max-width: 700px) {
+  /* Kontakt: Funktion über dem Namen, damit Mailadressen in eine Zeile passen */
+  .daten > div { grid-template-columns: 1fr; gap: .25rem; }
+  .daten a { white-space: nowrap; }
+}
+/* Slider-Steuerung unten: oben bündig mit der blauen Box, unten mit dem 112-Feld der Schnellleiste */
+@media (min-width: 901px) {
+  .buehne-steuer { top: calc(clamp(22rem, 60vh, 40rem) - 5rem); height: 4.625rem; align-items: stretch; }
+  .buehne-punkte { align-items: stretch; }
+  .buehne-steuer button { height: 100%; width: 3.5rem; }
+  .buehne-punkte button { width: 3.5rem; font-size: 1.125rem; }
+}
+/* --- Bürger-Info ------------------------------------------------------------------- */
+.nummern { background: var(--nachtblau); color: var(--weiss); }
+.nummern ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.nummern li { border-left: 2px solid var(--weiss); }
+.nummern li:first-child { border-left: 0; }
+.nummern li > b, .nummern li > a, .nummern li { display: block; }
+.nummern li, .nummern a { text-decoration: none; }
+.nummern li > b, .nummern a { padding: 1.4rem 1.5rem .2rem; }
+.nummern li > span { display: block; padding: 0 1.5rem 1.4rem; }
+.nummern a { padding-bottom: 1.4rem; height: 100%; }
+.nummern a:hover { background: var(--wehrrot); }
+.nummern b { display: block; font-size: var(--s-xl); font-stretch: 50%; font-weight: 800; line-height: 1; color: var(--reflex); white-space: nowrap; }
+.nummern span { display: block; font-weight: 650; margin-top: .35rem; }
+.nummer-112 { background: var(--wehrrot); }
+.nummer-112 b { color: var(--weiss); }
+.ratgeber-gruppe { margin: 0 0 1.5rem; padding-bottom: .6rem; border-bottom: 3px solid var(--russ); }
+.ratgeber { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.ratgeber a { display: flex; flex-direction: column; height: 100%; background: var(--kalk); text-decoration: none; border-bottom: 6px solid var(--wehrrot); transition: background-color .15s; }
+.ratgeber a:hover { background: var(--nachtblau); color: var(--weiss); }
+.ratgeber img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
+.ratgeber b { display: block; padding: 1.1rem 1.25rem 0; font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; line-height: 1; text-transform: uppercase; }
+.ratgeber span { display: block; padding: .5rem 1.25rem 1.25rem; font-size: 1.0625rem; line-height: 1.45; }
+.seitenkopf--bild { position: relative; }
+.bild-hinweis { position: absolute; right: var(--rand); bottom: 0; z-index: 2; background: var(--nachtblau); color: var(--weiss); font-size: .8125rem; font-weight: 600; padding: .3rem .6rem; }
+.ki-hinweis { margin: 0; font-size: 1rem; }
+.ratgeber-mehr { background: var(--kalk); }
+.ratgeber-mehr .ratgeber a { background: var(--weiss); }
+.ratgeber-mehr .ratgeber a:hover { background: var(--nachtblau); }
+@media (max-width: 1100px) { .ratgeber { grid-template-columns: repeat(2, minmax(0, 1fr)); } .nummern ul { grid-template-columns: repeat(2, minmax(0, 1fr)); } .nummern li:nth-child(3) { border-left: 0; } .nummern li:nth-child(n+3) { border-top: 2px solid var(--weiss); } }
+@media (max-width: 700px) { .ratgeber { grid-template-columns: 1fr; } .nummern li > b, .nummern a { padding: 1rem 1rem .1rem; } .nummern li > span { padding: 0 1rem 1rem; } .nummern a { padding-bottom: 1rem; } .nummern b { font-size: var(--s-l); } .nummern span { font-size: .9375rem; } }
+/* --- Bürger-Info: Lesetext ------------------------------------------------------- */
+.text--ratgeber { font-size: 1.125rem; line-height: 1.65; }
+.text--ratgeber > p:first-of-type:not(.merke) { font-size: var(--s-m); line-height: 1.5; font-weight: 500; }
+.text--ratgeber h2 { font-size: var(--s-xl); font-stretch: 62.5%; font-weight: 800; border-top: 3px solid var(--russ); padding-top: .9rem; margin: 3rem 0 1.1rem; }
+.text--ratgeber > ul { list-style: none; padding: 0; }
+.text--ratgeber > ul li { position: relative; padding-left: 1.6rem; margin-bottom: .6rem; }
+.text--ratgeber > ul li::before { content: ""; position: absolute; left: 0; top: .55em; width: .6rem; height: .6rem; background: var(--wehrrot); }
+.text--ratgeber > ol:not(.grafik) { list-style: none; padding: 0; counter-reset: n; }
+.text--ratgeber > ol:not(.grafik) li { counter-increment: n; position: relative; padding-left: 3rem; margin-bottom: .9rem; min-height: 2.2rem; }
+.text--ratgeber > ol:not(.grafik) li::before { content: counter(n); position: absolute; left: 0; top: 0; width: 2.1rem; height: 2.1rem; display: grid; place-items: center; background: var(--nachtblau); color: var(--reflex); font-stretch: 50%; font-weight: 800; font-size: 1.375rem; }
+.merke { margin: 0 0 2rem; padding: 1.25rem 1.5rem; background: var(--reflex); color: var(--russ); font-size: var(--s-m); font-weight: 700; line-height: 1.35; border-left: 8px solid var(--wehrrot); }
+.merke .label { display: block; color: var(--wehrrot); margin-bottom: .35rem; }
+/* --- Bürger-Info: Grafiken -------------------------------------------------------- */
+.grafik { margin: 1.75rem 0 2.25rem; padding: 0; }
+.grafik svg { display: block; width: 100%; height: auto; }
+.grafik svg text { font-family: inherit; }
+.grafik figcaption b, .kacheln b { display: block; font-size: 1.125rem; font-weight: 750; line-height: 1.2; }
+.grafik figcaption span { display: block; font-size: 1rem; line-height: 1.45; margin-top: .25rem; }
+.grafik--2, .grafik--3 { display: grid; gap: 1rem; }
+.grafik--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grafik--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grafik--2 figure, .grafik--3 figure { margin: 0; background: var(--kalk); padding: 1rem; display: flex; flex-direction: column; gap: .75rem; }
+.sig figcaption b { color: var(--wehrrot); font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; }
+.sig p { margin: 0; font-size: 1rem; line-height: 1.45; border-top: 2px solid var(--russ); padding-top: .6rem; }
+.gasse svg { max-width: 12rem; margin-inline: auto; }
+.vergleich svg { max-width: 15rem; margin-inline: auto; }
+.vergleich .zeichen { width: 1.1em; height: 1.1em; vertical-align: -.15em; margin-right: .3rem; }
+.vergleich--falsch { border-top: 6px solid var(--wehrrot); }
+.vergleich--falsch figcaption b { color: var(--wehrrot); }
+.vergleich--richtig { border-top: 6px solid var(--nachtblau); }
+.breitbild, .waldrand, .index, .haus, .jahr { background: var(--kalk); padding: 1rem; }
+.breitbild figcaption, .waldrand figcaption, .index figcaption { margin-top: .75rem; }
+.kacheln { list-style: none; display: grid; gap: .75rem; }
+.kacheln--5 { grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); }
+.kacheln--4 { grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); }
+.kacheln--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.kacheln li { margin: 0 !important; padding: 1rem 1.1rem 1.1rem !important; background: var(--kalk); border-top: 6px solid var(--wehrrot); }
+.kacheln li::before { content: none !important; }
+.kacheln b { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; margin-top: .35rem; }
+
+.kacheln--blau li { background: var(--nachtblau); color: var(--weiss); border-top-color: var(--reflex); }
+
+.kachel-ico { width: 3rem; height: 3rem; color: var(--wehrrot); }
+/* Haus mit Rauchmeldern */
+.haus-dach { height: 2.5rem; }
+
+.haus-legende { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: .9rem; font-size: 1rem; font-weight: 600; }
+.haus-legende span { display: inline-flex; align-items: center; gap: .45rem; }
+/* Waldbrandindex */
+.index-stufen { list-style: none; margin: 0; padding: 0 !important; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3px; }
+.index-stufen li { margin: 0 !important; padding: .75rem .6rem !important; display: flex; flex-direction: column; gap: .2rem; }
+.index-stufen li::before { content: none !important; }
+.index-stufen b { font-size: var(--s-xl); font-stretch: 50%; font-weight: 800; line-height: 1; }
+.index-stufen span { font-size: .9375rem; font-weight: 650; line-height: 1.2; }
+
+/* Jahreslauf */
+.jahr-raster { display: grid; grid-template-columns: minmax(8rem, 13rem) repeat(12, minmax(0, 1fr)); gap: .5rem 3px; align-items: center; }
+.jahr-monat { text-align: center; font-weight: 750; font-size: .875rem; }
+.jahr-titel { grid-column: 1; font-weight: 650; font-size: 1rem; line-height: 1.2; padding-right: .5rem; }
+.jahr-balken { display: block; height: 1.6rem; }
+.jahr-balken--russ { background: var(--russ); }
+.jahr-balken--bma { background: #9A4A00; }
+.jahr-balken--blau { background: var(--nachtblau); }
+.jahr-balken--rot { background: var(--wehrrot); }
+.jahr-balken--gelb { background: var(--reflex); outline: 2px solid var(--russ); outline-offset: -2px; }
+/* Vorratsrechner */
+.vorrat { background: var(--nachtblau); color: var(--weiss); padding: 1.25rem 1.5rem; display: grid; grid-template-columns: auto 1fr; gap: 1rem 2.5rem; align-items: center; }
+.vorrat-eingabe { display: grid; gap: .9rem; font-weight: 650; }
+.vorrat-eingabe > label { display: grid; gap: .4rem; }
+.vorrat-zahl { display: inline-flex; }
+.vorrat-zahl button { width: 2.75rem; height: 2.75rem; border: 0; background: var(--reflex); color: var(--russ); font-size: 1.5rem; font-weight: 800; cursor: pointer; }
+.vorrat-zahl input { width: 4rem; height: 2.75rem; border: 0; text-align: center; font: inherit; font-size: 1.25rem; font-weight: 800; color: var(--russ); background: var(--weiss); -moz-appearance: textfield; }
+.vorrat-zahl input::-webkit-inner-spin-button { -webkit-appearance: none; }
+.vorrat fieldset { border: 0; margin: 0; padding: 0; display: flex; gap: 1.25rem; flex-wrap: wrap; }
+.vorrat legend { padding: 0; margin-bottom: .4rem; }
+.vorrat fieldset label { display: inline-flex; gap: .4rem; align-items: center; }
+.vorrat input[type=radio] { width: 1.2rem; height: 1.2rem; accent-color: var(--reflex); }
+.vorrat-ergebnis { margin: 0; font-size: 1.125rem; }
+.vorrat-ergebnis b { display: block; color: var(--reflex); font-size: var(--s-2xl); font-stretch: 50%; font-weight: 800; line-height: 1; }
+.vorrat-ergebnis span { display: block; margin-top: .4rem; font-size: 1rem; }
+@media (max-width: 800px) {
+  .grafik--3, .kacheln--3 { grid-template-columns: 1fr; }
+  .gasse svg { max-width: 9rem; }
+  .grafik--3 .gasse { flex-direction: row; align-items: center; }
+  .vorrat { grid-template-columns: 1fr; }
+  .jahr-raster { grid-template-columns: minmax(6.5rem, 8rem) repeat(12, minmax(0, 1fr)); }
+  .jahr-titel { font-size: .875rem; }
+  .jahr-monat { font-size: .75rem; }
+  .index-stufen span { font-size: .8125rem; }
+  .merke { font-size: 1.125rem; }
+}
+@media (max-width: 520px) { .grafik--2 { grid-template-columns: 1fr; } .index-stufen { grid-template-columns: 1fr; } .index-stufen li { flex-direction: row; align-items: center; gap: .75rem; }  }
+.text .grafik { padding-left: 0; }
+.text .grafik.breitbild, .text .grafik.waldrand, .text .grafik.index, .text .grafik.haus, .text .grafik.jahr { padding: 1rem; }
+.grafik svg.kachel-ico { width: 3rem; height: 3rem; }
+.grafik svg.zeichen { display: inline-block; width: 1.1em; height: 1.1em; vertical-align: -.15em; margin-right: .3rem; }
+.haus .haus-legende span { display: inline-flex; margin: 0; }
+@media (min-width: 1101px) { .kacheln--5 { grid-template-columns: repeat(5, minmax(0, 1fr)); } .kacheln--5 b { font-size: 1.375rem; } }
+
+/* Kopf: Menüpunkte etwas enger, Social-Icons klein und ruhig neben „Mitmachen“ */
+@media (min-width: 1081px) {
+  .nav-extra { gap: .4rem; }
+  .nav-social { width: 2.75rem; height: 2.75rem; background: var(--weiss); color: var(--nachtblau); border: 2px solid var(--nachtblau); }
+  .nav-social:hover { background: var(--nachtblau); color: var(--weiss); }
+  .nav-social svg { width: 1.15rem; height: 1.15rem; }
+  .nav-link { letter-spacing: .05em; padding-inline: .8rem; }
+  .kopf nav { gap: 1.5rem; }
+}
+/* --- Bürger-Info: Grafiken, Runde 2 ---------------------------------------------- */
+/* Sirenen: dunkle Karten, gelbe Tonkurve, Hörprobe */
+.sirenen { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.sirenen .sig { margin: 0; background: var(--nachtblau); color: var(--weiss); padding: 1.25rem 1.25rem 1.1rem; display: flex; flex-direction: column; gap: .9rem; border-top: 6px solid var(--wehrrot); }
+.sirenen .sig figcaption b { color: var(--reflex); font-size: var(--s-xl); font-stretch: 50%; font-weight: 800; text-transform: uppercase; line-height: .95; margin: .2rem 0 .3rem; }
+.sirenen .sig figcaption span { color: var(--weiss); }
+.sig-nr { font-size: .8125rem !important; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; }
+.sirenen svg path[stroke="var(--russ)"] { stroke: var(--weiss); }
+.sirenen svg text { fill: var(--weiss); }
+.sirenen .sig-tun { margin: 0; padding-top: .8rem; border-top: 2px solid var(--weiss); font-size: 1rem; line-height: 1.45; flex: 1; }
+.sig-hoeren { align-self: flex-start; display: inline-flex; align-items: center; gap: .5rem; padding: .6rem 1rem; border: 0; background: var(--reflex); color: var(--russ); font: inherit; font-weight: 750; font-size: .9375rem; letter-spacing: .05em; text-transform: uppercase; cursor: pointer; }
+.sig-hoeren svg { width: 1rem; height: 1rem; }
+.sig-hoeren:hover, .sig-hoeren.spielt { background: var(--weiss); }
+.sig-hinweis { grid-column: 1 / -1; margin: 0; font-size: .9375rem; }
+/* Anruf: fünf W-Fragen als Gesprächsablauf */
+.anruf { margin-left: 0; margin-right: 0; border: 3px solid var(--nachtblau); }
+.anruf-kopf { display: flex; align-items: baseline; gap: 1rem; background: var(--nachtblau); color: var(--weiss); padding: .9rem 1.25rem; }
+.anruf-kopf b { color: var(--reflex); font-size: var(--s-2xl); font-stretch: 50%; font-weight: 800; line-height: .9; }
+.anruf-kopf span { font-weight: 650; font-size: 1.125rem; }
+.text--ratgeber .anruf-liste { list-style: none; margin: 0; padding: 0; }
+.text--ratgeber .anruf-liste li { display: grid; grid-template-columns: 3rem 9rem minmax(0, 1fr); gap: 1rem; align-items: center; margin: 0; padding: .9rem 1.25rem; border-top: 2px solid var(--kalk); min-height: 0; }
+.text--ratgeber .anruf-liste li::before { content: none; }
+.anruf-nr { width: 2.6rem; height: 2.6rem; display: grid; place-items: center; background: var(--wehrrot); color: var(--weiss); font-size: 1.5rem; font-stretch: 50%; font-weight: 800; }
+.anruf-liste b { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; color: var(--wehrrot); line-height: 1; }
+.anruf-liste li:last-child { background: var(--reflex); }
+.anruf-liste li:last-child .anruf-nr { background: var(--russ); }
+.anruf-liste li:last-child b { color: var(--russ); }
+.anruf-text { font-size: 1.0625rem; line-height: 1.4; }
+/* Brandfall: vier Pfeile */
+.text--ratgeber .pfeile { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin-left: 0; margin-right: 0; }
+.text--ratgeber .pfeile li { position: relative; margin: 0; padding: 1.25rem 2rem 1.4rem 2.1rem; min-height: 0; color: var(--weiss); clip-path: polygon(0 0, calc(100% - 1.1rem) 0, 100% 50%, calc(100% - 1.1rem) 100%, 0 100%, 1.1rem 50%); display: flex; flex-direction: column; gap: .35rem; }
+.text--ratgeber .pfeile li::before { content: none; }
+.text--ratgeber .pfeile li:first-child { clip-path: polygon(0 0, calc(100% - 1.1rem) 0, 100% 50%, calc(100% - 1.1rem) 100%, 0 100%); padding-left: 1.25rem; }
+   
+.pfeil-nr { font-size: var(--s-2xl); font-stretch: 50%; font-weight: 800; line-height: .85; color: var(--reflex); }
+.pfeil-ico { position: absolute; right: 1.9rem; top: 1.25rem; width: 1.75rem; height: 1.75rem; color: var(--reflex); }
+.pfeile b { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; margin-top: .3rem; }
+.pfeile li > span:last-child { font-size: .9375rem; line-height: 1.4; }
+/* Haus mit Rauchmeldern */
+.haus { background: var(--kalk); padding: 1.25rem 1.25rem 1rem !important; }
+.haus-dach { display: block; width: 100%; height: 3.5rem; }
+.haus-koerper { border: 4px solid var(--nachtblau); border-top: 0; background: var(--nachtblau); display: grid; gap: 4px; }
+.geschoss { display: grid; grid-template-columns: 2.25rem minmax(0, 1fr); background: var(--nachtblau); }
+.geschoss-name { writing-mode: vertical-rl; transform: rotate(180deg); text-align: center; color: var(--reflex); font-size: .8125rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; align-self: center; justify-self: center; }
+.geschoss ul { list-style: none; margin: 0; padding: 0; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px; }
+.text--ratgeber .geschoss .raum { margin: 0; padding: 0 .75rem 1rem; min-height: 0; background: var(--weiss); display: flex; flex-direction: column; align-items: center; text-align: center; gap: .35rem; border-top: 4px solid var(--russ); }
+.text--ratgeber .geschoss .raum::before { content: none; }
+.geschoss .raum b { font-size: 1.0625rem; font-weight: 750; line-height: 1.2; }
+.grafik svg.rm-ico { width: 2.5rem; height: 1.25rem; margin-top: -4px; }
+.rm-ico path:first-child { fill: var(--wehrrot); }
+.rm-ico circle { fill: var(--reflex); }
+.raum--e .rm-ico path:first-child { fill: var(--nachtblau); }
+.raum--x { background: var(--kalk) !important; }
+.raum--x .rm-ico path:first-child { fill: var(--weiss); stroke: var(--russ); stroke-width: 2; }
+.raum--x .rm-ico circle { fill: var(--russ); }
+.melder-x { stroke: var(--wehrrot); stroke-width: 3; stroke-linecap: round; }
+.raum-status { display: inline-block; padding: .15rem .45rem; font-size: .8125rem; font-weight: 750; letter-spacing: .04em; text-transform: uppercase; background: var(--wehrrot); color: var(--weiss); }
+.raum--e .raum-status, .raum-status--e { background: var(--nachtblau); }
+.raum--x .raum-status, .raum-status--x { background: var(--russ); }
+.raum-status--p { background: var(--wehrrot); }
+.haus .haus-legende { margin-top: 1rem; gap: .5rem; }
+.haus .haus-legende .raum-status { display: inline-block; }
+/* Waldbrandindex: steigende Säulen */
+.index { background: var(--kalk); padding: 1.25rem !important; }
+.index-kopf { display: flex; flex-wrap: wrap; align-items: baseline; gap: .25rem 1rem; margin-bottom: 1rem; }
+.index-kopf b { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; }
+.index-kopf span { font-size: .9375rem; font-weight: 600; }
+.text--ratgeber .index-stufen { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; align-items: end; }
+.text--ratgeber .index-stufen li { margin: 0; padding: 0 !important; min-height: 0; background: none; display: flex; flex-direction: column; gap: .4rem; }
+.text--ratgeber .index-stufen li::before { content: none; }
+.index-balken { display: flex; align-items: flex-end; height: var(--h); padding: .4rem .6rem; }
+.index-balken b { font-size: var(--s-xl); font-stretch: 50%; font-weight: 800; line-height: 1; }
+
+.index-text { font-size: .9375rem; font-weight: 700; line-height: 1.2; }
+.index-grenze { display: flex; gap: .75rem; align-items: center; margin-top: 1rem; padding: .8rem 1rem; background: var(--wehrrot); color: var(--weiss); font-size: 1.0625rem; line-height: 1.35; }
+.index-grenze .ico { flex: none; width: 1.75rem; height: 1.75rem; color: var(--reflex); }
+/* Jahreslauf */
+.jahr { padding: 1.25rem !important; }
+.jahr-raster { position: relative; grid-template-columns: minmax(10rem, 13rem) repeat(12, minmax(0, 1fr)); gap: .6rem 3px; }
+.jahr-monat { font-size: .8125rem; padding: .2rem 0; }
+.jahr-monat.ist-jetzt { background: var(--wehrrot); color: var(--weiss); }
+.jahr-jetzt { grid-column: var(--jetzt); grid-row: 2 / 7; justify-self: center; width: 3px; height: 100%; background: var(--wehrrot); z-index: 1; }
+.jahr-titel { display: flex; align-items: center; gap: .6rem; }
+.jahr-titel svg { flex: none; width: 1.6rem; height: 1.6rem; color: var(--wehrrot); }
+.jahr-titel b { display: block; font-size: 1rem; line-height: 1.1; }
+.jahr-titel small { display: block; font-size: .8125rem; font-weight: 600; }
+.jahr-balken { height: 2rem; }
+.jahr-legende { display: flex; align-items: center; gap: .5rem; margin-top: .9rem; font-size: .9375rem; font-weight: 700; }
+.jahr-jetzt-muster { display: inline-block; width: 3px; height: 1.1rem; background: var(--wehrrot); }
+/* Vorrat */
+.vorrat { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); padding: 0; gap: 0; align-items: stretch; }
+.vorrat-eingabe { padding: 1.5rem; display: grid; gap: 1.25rem; align-content: start; }
+.vorrat-feld > span:first-child, .vorrat legend { display: block; font-size: .8125rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; color: var(--reflex); margin-bottom: .5rem; }
+.vorrat-zahl button { width: 3.25rem; height: 3.25rem; font-size: 1.75rem; }
+.vorrat-zahl input { width: 4.5rem; height: 3.25rem; font-size: var(--s-l); font-stretch: 62.5%; }
+.vorrat-tage { display: inline-flex; border: 2px solid var(--weiss); }
+.vorrat-tage label { position: relative; cursor: pointer; }
+.vorrat-tage input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.vorrat-tage span { display: block; padding: .7rem 1.1rem; font-weight: 750; }
+.vorrat-tage input:checked + span { background: var(--reflex); color: var(--russ); }
+.vorrat-tage input:focus-visible + span { outline: 3px solid var(--weiss); outline-offset: 2px; }
+.vorrat-ergebnis { background: var(--reflex); color: var(--russ); padding: 1.5rem; display: flex; flex-direction: column; gap: .5rem; }
+.vorrat-liter { margin: 0; display: flex; align-items: baseline; gap: .6rem; flex-wrap: wrap; }
+.vorrat-liter output { font-size: clamp(3.5rem, 8vw, 5.5rem); font-stretch: 50%; font-weight: 800; line-height: .85; }
+.vorrat-liter span { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; }
+.vorrat-kisten { margin: 0; font-weight: 700; }
+.vorrat-bild { display: flex; flex-wrap: wrap; gap: 4px; min-height: 1.8rem; }
+.vorrat-bild svg { width: 2rem; height: 1.7rem; }
+.vorrat-bild rect { fill: var(--nachtblau); }
+.vorrat-bild path { fill: none; stroke: var(--nachtblau); stroke-width: 3; }
+.vorrat-formel { margin: auto 0 0; font-size: .9375rem; font-weight: 600; }
+@media (max-width: 900px) {
+  .sirenen { grid-template-columns: 1fr; }
+  .text--ratgeber .pfeile { grid-template-columns: 1fr; }
+  .text--ratgeber .pfeile li, .text--ratgeber .pfeile li:first-child { clip-path: polygon(0 0, 100% 0, 100% calc(100% - .9rem), 50% 100%, 0 calc(100% - .9rem)); padding: 1rem 1.25rem 1.9rem; }
+  .text--ratgeber .pfeile li:last-child { clip-path: none; padding-bottom: 1.1rem; }
+  .pfeil-ico { right: 1.25rem; top: 1rem; }
+  .vorrat { grid-template-columns: 1fr; }
+  .text--ratgeber .anruf-liste li { grid-template-columns: 2.6rem minmax(0, 1fr); gap: .25rem .9rem; padding: .8rem 1rem; }
+  .anruf-text { grid-column: 2; }
+  .jahr-raster { grid-template-columns: minmax(7.5rem, 9rem) repeat(12, minmax(0, 1fr)); }
+  .jahr-titel small { display: none; }
+  .jahr-titel svg { width: 1.2rem; height: 1.2rem; }
+  .jahr-monat { font-size: .625rem; }
+}
+@media (max-width: 520px) {
+  .geschoss .raum b { font-size: .875rem; }
+  .text--ratgeber .geschoss .raum { padding: 0 .3rem .75rem; }
+  .raum-status { font-size: .6875rem; padding: .1rem .3rem; }
+  .text--ratgeber .index-stufen { gap: 3px; }
+  .index-text { font-size: .75rem; }
+  .jahr-monat { font-size: 0; }
+  .jahr-monat::first-letter { font-size: .625rem; }
+}
+
+.grafik svg.pfeil-ico { position: absolute; right: 1.9rem; top: 1.25rem; width: 1.75rem; height: 1.75rem; }
+.grafik .jahr-titel svg { width: 1.6rem; height: 1.6rem; }
+.vorrat-kisten span { display: inline; margin: 0; font-size: inherit; }
+@media (max-width: 900px) { .grafik svg.pfeil-ico { right: 1.25rem; top: 1rem; } .grafik .jahr-titel svg { width: 1.2rem; height: 1.2rem; } }
+.geschoss { grid-template-columns: 3.5rem minmax(0, 1fr); }
+.geschoss-name { writing-mode: horizontal-tb; transform: none; font-size: .875rem; }
+@media (max-width: 520px) { .geschoss { grid-template-columns: 2.6rem minmax(0, 1fr); } .geschoss-name { font-size: .6875rem; letter-spacing: .02em; } }
+@media (max-width: 520px) {
+  .haus { padding: .75rem .5rem .75rem !important; }
+  .geschoss { grid-template-columns: 2rem minmax(0, 1fr); }
+  .geschoss .raum b { font-size: .8125rem; hyphens: auto; overflow-wrap: anywhere; }
+  .text--ratgeber .geschoss .raum { padding: 0 .25rem .6rem; }
+  .haus .haus-legende .raum-status { font-size: .6875rem; }
+}
+/* Kopf zwischen Tablet und großem Desktop: alles passt in eine Zeile */
+@media (min-width: 1081px) and (max-width: 1360px) {
+  .logo img { height: 3.5rem; }
+  .nav-link { font-size: .9375rem; letter-spacing: .03em; padding-inline: .55rem; }
+  .kopf nav { gap: 1rem; }
+  .kopf-innen { gap: 1rem; }
+}
+.nav-link { white-space: nowrap; line-height: 1.3; }   /* Knopf (Untermenü) und Link gleich hoch, sonst stehen die Linien versetzt */
+@media (min-width: 1081px) and (max-width: 1200px) {
+  .logo img { height: 3rem; }
+  .nav-link { font-size: .875rem; padding-inline: .45rem; }
+  .nav-mitmachen { padding-inline: 1rem; }
+}
+/* Grafiken: eigene, engere Zeilenhöhe statt der des Fließtexts */
+.text--ratgeber .grafik { line-height: 1.4; }
+.kacheln li > span { display: block; font-size: 1rem; line-height: 1.4; margin-top: .3rem; }
+/* Wiederhergestellt (vom Aufräum-Skript fälschlich entfernt, Skript ist korrigiert) */
+.pfeil-1 { background: var(--wehrrot); } .pfeil-2 { background: #7A1514; } .pfeil-3 { background: var(--nachtblau); } .pfeil-4 { background: var(--russ); }
+.stufe-1 .index-balken { background: var(--weiss); color: var(--russ); border: 2px solid var(--russ); }
+.stufe-2 .index-balken { background: var(--reflex); color: var(--russ); }
+.stufe-3 .index-balken { background: #9A4A00; color: var(--weiss); }
+.stufe-4 .index-balken { background: var(--wehrrot); color: var(--weiss); }
+.stufe-5 .index-balken { background: var(--russ); color: var(--weiss); }
+/* Kopf: Menüpunkte, Button und Logo-Schriftzug stehen auf einer Grundlinie.
+   Die Grundlinie des Schriftzugs liegt bei 85,9 % der Logohöhe (viewBox 18–202, Basis 176). */
+@media (min-width: 1081px) {
+  .kopf-innen { --logo-h: 4.25rem; align-items: baseline; padding-top: .75rem; }
+  .logo { display: flex; align-self: baseline; transform: translateY(calc(var(--logo-h) * .1413)); }
+  .logo img { height: var(--logo-h); }
+  .kopf nav, .nav-liste, .nav-extra { align-items: baseline; }
+}
+@media (min-width: 1081px) and (max-width: 1360px) { .kopf-innen { --logo-h: 3.5rem; } }
+@media (min-width: 1081px) and (max-width: 1200px) { .kopf-innen { --logo-h: 3rem; } }
+@media (min-width: 1081px) {
+  .kopf-innen { padding-top: 0; padding-bottom: .5rem; min-height: 0; }
+  .nav-link { padding-block: .5rem .6rem; }
+  .nav-mitmachen { height: 2.75rem; }
+}
+@media (min-width: 1361px) { :root { --kopf-h: 6.3rem; } }
+/* Einsatzzahl des Jahres am Menüpunkt Einsatzabteilung */
+.nav-zahl { display: inline-block; min-width: 1.6rem; padding: .1rem .35rem; background: var(--wehrrot); color: var(--weiss); font-size: .875rem; font-stretch: 62.5%; font-weight: 800; letter-spacing: 0; line-height: 1.2; text-align: center; border-radius: 2px; }
+@media (max-width: 1080px) { .nav-zahl { background: var(--reflex); color: var(--russ); } }
+@media (max-width: 1080px) { .nav-zahl { margin-right: auto; margin-left: .6rem; font-size: 1rem; } }
+/* Fußzeile unten: Rechtliches links, © mittig, ADVEMA rechts */
+.fuss-unten { display: grid; grid-template-columns: 1fr auto 1fr; }
+.fuss-copy { text-align: center; }
+.fuss-unten .advema-signatur { justify-self: end; }
+@media (max-width: 900px) { .fuss-unten { grid-template-columns: 1fr; justify-items: start; } .fuss-copy { text-align: left; } .fuss-unten .advema-signatur { justify-self: start; } }
+.vorschau-balken { background: var(--reflex); color: var(--russ); padding: .8rem var(--rand); text-align: center; font-weight: 600; border-bottom: 3px solid var(--russ); }
+/* Lage-Hinweis (aus der Verwaltung ein- und ausschaltbar) */
+.lage--warnung { background: var(--reflex); color: var(--russ); border-bottom: 3px solid var(--wehrrot); }
+.lage--info { background: var(--nachtblau); color: var(--weiss); border-bottom: 3px solid var(--reflex); }
+.lage-innen { max-width: 1440px; margin-inline: auto; padding: 0 var(--rand); display: flex; align-items: stretch; }
+.lage-innen b { display: flex; align-items: center; gap: .5rem; flex: none; padding: .85rem 1.1rem; background: var(--wehrrot); color: var(--weiss); font-size: 1rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.lage--info .lage-innen b { background: var(--reflex); color: var(--russ); }
+.lage-innen b .ico { width: 1.4rem; height: 1.4rem; stroke-width: 2.2; }
+.lage-innen span { align-self: center; padding: .85rem 1.25rem; font-size: 1.1875rem; font-weight: 700; line-height: 1.35; text-wrap: pretty; }
+@media (max-width: 700px) { .lage-innen { padding: 0; flex-direction: column; } .lage-innen span { align-self: stretch; } .lage-innen b { padding: .45rem 1rem; font-size: .875rem; } .lage-innen b .ico { width: 1.2rem; height: 1.2rem; } .lage-innen span { padding: .75rem 1rem; font-size: 1rem; } }
+/* Termine */
+.terminliste { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
+.termin { display: grid; grid-template-columns: 6rem minmax(0, 1fr) auto; gap: 1.75rem; align-items: center; background: var(--kalk); padding: 1.25rem 1.5rem 1.25rem 1.25rem; border-left: 8px solid var(--wehrrot); }
+.termin--uebung, .termin--jugend { border-left-color: var(--nachtblau); }
+.termin-tag { display: grid; text-align: center; background: var(--nachtblau); color: var(--weiss); padding: .55rem 0 .6rem; line-height: 1; }
+.termin-tag b { font-size: var(--s-2xl); font-stretch: 50%; font-weight: 800; line-height: .9; margin: .15rem 0 .2rem; }
+.termin-tag span { font-size: .875rem; font-stretch: 62.5%; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; padding-inline: .2rem; }
+.termin-text { min-width: 0; }
+.termin-text .label { display: flex; gap: .75rem; align-items: center; color: var(--wehrrot); }
+.termin-bald { color: var(--nachtblau); }
+.termin-text h2 { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; margin: .3rem 0 .6rem; }
+.termin-daten { margin: 0; display: flex; flex-wrap: wrap; gap: .4rem 1.75rem; line-height: 1.3; }
+.termin-daten div { display: flex; align-items: center; gap: .5rem; }
+.termin-daten dt { display: flex; color: var(--wehrrot); }
+.termin-daten dt .ico { width: 1.25rem; height: 1.25rem; stroke-width: 2; }
+.termin-daten dd { margin: 0; font-weight: 600; font-size: 1.0625rem; }
+.terminliste .termin-tag { padding: 0 0 .65rem; overflow: hidden; }
+.terminliste .termin-tag span:first-child { background: var(--wehrrot); padding: .35rem .2rem .3rem; margin-bottom: .45rem; }
+.termin-kal { display: inline-flex; align-items: center; gap: .5rem; }
+.termin-kal .ico { width: 1.15rem; height: 1.15rem; }
+.termin-info { margin: .6rem 0 0; line-height: 1.4; }
+.termin-abo { margin-top: 2rem; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.5rem; border: 2px solid var(--nachtblau); }
+.termin-abo p { margin: 0; display: grid; gap: .2rem; line-height: 1.3; }
+.termin-abo .btn { white-space: nowrap; flex-shrink: 0; }
+.termin-abo b { font-size: var(--s-m); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; color: var(--nachtblau); }
+@media (max-width: 700px) {
+  .termin { grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1rem; padding: 1rem; }
+  .termin-kal { grid-column: 1 / -1; justify-self: stretch; text-align: center; }
+  .termin-abo { flex-direction: column; align-items: stretch; text-align: left; }
+}
+.start-termine { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr)); gap: 1rem; }
+.start-termine a { display: grid; grid-template-columns: 4.5rem minmax(0, 1fr); gap: 1.1rem; align-items: center; padding: 1rem 1.25rem 1rem 1rem; background: var(--kalk); border-left: 6px solid var(--wehrrot); text-decoration: none; height: 100%; }
+.start-termine a > span:last-child { min-width: 0; }
+.start-termine a:hover { background: var(--nachtblau); color: var(--weiss); }
+.start-termine a:hover .termin-tag { background: var(--wehrrot); }
+.start-termin-titel { display: block; font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; margin-bottom: .35rem; }
+.start-termine small { display: block; font-size: .9375rem; line-height: 1.3; }
+.start-termine small:first-of-type { font-weight: 650; }
+@media (max-width: 900px) { .start-termine { grid-template-columns: 1fr; } }
+/* Altes Logo wieder eingesetzt (30.11./01.12.2026): Kopf mittig ausrichten statt an der Schriftlinie des neuen Logos */
+@media (min-width: 1081px) {
+  .kopf-innen { align-items: center; padding-bottom: 0; min-height: var(--kopf-h); }
+  .logo { transform: none; align-self: center; }
+  .kopf nav, .nav-liste, .nav-extra { align-items: center; }
+  .kopf-innen { --logo-h: 3.6rem; }
+}
+@media (min-width: 1361px) { :root { --kopf-h: 5.5rem; } }
+/* Jugendfeuerwehr: Infos für Eltern */
+.eltern-fakten { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+.eltern-fakten li { background: var(--nachtblau); color: var(--weiss); padding: 1.25rem 1.5rem; border-top: 6px solid var(--reflex); }
+.eltern-fakten b { display: block; font-size: var(--s-2xl); font-stretch: 50%; font-weight: 800; line-height: .9; color: var(--reflex); }
+.eltern-fakten span { display: block; margin-top: .4rem; font-weight: 650; }
+.eltern-fragen { border-top: 3px solid var(--russ); }
+.eltern-fragen details { border-bottom: 1px solid var(--russ); }
+.eltern-fragen summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1rem 0; cursor: pointer; list-style: none; font-weight: 700; font-size: 1.125rem; }
+.eltern-fragen summary::-webkit-details-marker { display: none; }
+.eltern-fragen summary::after { content: "+"; flex: none; width: 1.8rem; height: 1.8rem; display: grid; place-items: center; background: var(--wehrrot); color: var(--weiss); font-weight: 800; }
+.eltern-fragen details[open] summary::after { content: "–"; }
+.eltern-fragen p { margin: 0 0 1.1rem; max-width: 46rem; }
+.eltern-teaser { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1.5rem; margin-top: 2.5rem; padding: 1.4rem 1.4rem 1.4rem 1.75rem; background: var(--nachtblau); color: var(--weiss); border-left: 8px solid var(--wehrrot); text-decoration: none; }
+.eltern-teaser-text { display: grid; gap: .35rem; }
+.eltern-teaser b { font-size: var(--s-l); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; color: var(--reflex); }
+.eltern-teaser-text span { font-size: 1.0625rem; line-height: 1.35; color: var(--weiss); }
+.eltern-teaser-pfeil { display: grid; place-items: center; width: 3.25rem; height: 3.25rem; background: var(--reflex); color: var(--nachtblau); }
+.eltern-teaser-pfeil .ico { width: 1.5rem; height: 1.5rem; stroke-width: 2.4; }
+.eltern-teaser:hover { background: var(--wehrrot); border-left-color: var(--nachtblau); }
+.eltern-teaser:hover b { color: var(--weiss); }
+@media (max-width: 900px) { .eltern-fakten { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* Kamera gefüllt, damit sie neben der fetten Zahl nicht dünn wirkt */
+.el-fotos .ico { width: 1.05rem; height: 1.05rem; }
+.el-fotos .ico path { fill: currentColor; stroke-width: 2; }
+.el-fotos .ico circle { fill: var(--nachtblau); stroke: var(--nachtblau); stroke-width: 1.6; }
+
+/* Kein einzelnes Wort allein in der letzten Zeile, Überschriften ausgewogen */
+p, li, dd, figcaption, small, blockquote, td { text-wrap: pretty; }
+h1, h2, h3, h4 { text-wrap: balance; }
+
+/* Kurze Texte nie umbrechen (Knöpfe, Links, Fahrzeugnamen, Ticker) */
+.fuss a, .nowrap { white-space: nowrap; }
+@media (max-width: 700px) { .ek-abbinder .nowrap { white-space: normal; } }
+.lage-innen a { color: inherit; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.lage-innen a:hover { text-decoration-thickness: 3px; }
+/* Lage-Hinweis im Fokus: Ebene filtert die Seite darunter schwarz-weiß (kein Durchscheinen, nur Farbfilter) */
+.lage { position: relative; z-index: 9999; }
+.lage-fokus { position: fixed; inset: 0; z-index: 9998; pointer-events: none; backdrop-filter: grayscale(1) brightness(.55); -webkit-backdrop-filter: grayscale(1) brightness(.55); transition: backdrop-filter .8s, -webkit-backdrop-filter .8s; }
+.lage-fokus.ist-weg { backdrop-filter: grayscale(0) brightness(1); -webkit-backdrop-filter: grayscale(0) brightness(1); }
+.lage-fokus[hidden] { display: none; }
+@media (prefers-reduced-motion: reduce) { .lage-fokus { transition: none; } }
+/* --- 404 „Fehlalarm“: Alarmdepesche auf dem Melder ------------------------------------------ */
+.f404 { background: var(--nachtblau); color: var(--weiss); border-bottom: 8px solid var(--wehrrot); }
+.f404-innen { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; padding-block: clamp(3rem, 7vw, 6rem); }
+.f404-melder { background: var(--russ); padding: 1rem 1.1rem 1.25rem; border: 3px solid var(--weiss); max-width: 30rem; }
+.f404-melder-kopf { display: flex; align-items: center; gap: .6rem; margin-bottom: .8rem; font-size: .75rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.f404-led { width: .8rem; height: .8rem; background: var(--wehrrot); animation: f404-blink 1s steps(1) infinite; }
+.f404-display { background: var(--reflex); color: var(--russ); padding: 1.1rem 1.25rem 1.25rem; font-stretch: 62.5%; text-transform: uppercase; }
+.f404-alarm { display: block; font-size: clamp(3.5rem, 8vw, 5.5rem); font-stretch: 50%; font-weight: 800; line-height: .9; }
+.f404-stichwort { display: inline-block; margin: .5rem 0 .9rem; padding: .15rem .6rem; background: var(--wehrrot); color: var(--weiss); font-size: 1.375rem; font-weight: 800; letter-spacing: .04em; }
+.f404-display dl { margin: 0; display: grid; gap: .3rem; border-top: 3px solid var(--russ); padding-top: .7rem; }
+.f404-display dl div { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .5rem; font-size: 1.125rem; font-weight: 700; line-height: 1.25; }
+.f404-display dt { font-weight: 800; }
+.f404-display dd { margin: 0; overflow-wrap: anywhere; text-transform: none; font-stretch: 87.5%; }
+.f404-cursor { display: inline-block; width: .55em; height: 1em; margin-left: .2em; vertical-align: -.12em; background: var(--russ); animation: f404-blink 1s steps(1) infinite; }
+@keyframes f404-blink { 50% { background: var(--reflex); } }
+.f404-led { animation-name: f404-led; } @keyframes f404-led { 50% { background: var(--russ); } }
+.f404-text .label { color: var(--reflex); }
+.f404-text h1 { margin: .4rem 0 1rem; font-size: clamp(4rem, 11vw, 8.5rem); font-stretch: 50%; font-weight: 800; text-transform: uppercase; line-height: .85; }
+.f404-text .lead { margin: 0 0 1.75rem; max-width: 34rem; }
+.f404-text code { display: block; margin: .15rem 0 .5rem; font-family: inherit; font-weight: 700; color: var(--reflex); overflow-wrap: anywhere; hyphens: none; }
+.f404-knoepfe { display: flex; flex-wrap: wrap; gap: .75rem; }
+.btn--linie-weiss { background: var(--nachtblau); border-color: var(--weiss); color: var(--weiss); }
+.btn--linie-weiss:hover { background: var(--weiss); color: var(--nachtblau); }
+.f404-ziele { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.f404-ziele a { display: flex; align-items: center; gap: 1rem; height: 100%; padding: 1.1rem 1.25rem; background: var(--kalk); border-left: 6px solid var(--wehrrot); text-decoration: none; }
+.f404-ziele .ico { width: 1.8rem; height: 1.8rem; flex: none; color: var(--wehrrot); stroke-width: 1.8; }
+.f404-ziele span { display: grid; gap: .1rem; }
+.f404-ziele b { font-size: var(--s-m); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1.05; }
+.f404-ziele small { font-size: .9375rem; }
+.f404-ziele a:hover { background: var(--nachtblau); color: var(--weiss); }
+.f404-ziele a:hover .ico { color: var(--reflex); }
+@media (max-width: 900px) { .f404-innen { grid-template-columns: 1fr; } .f404-melder { order: 2; } .f404-ziele { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .f404-ziele { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .f404-led, .f404-cursor { animation: none; } }
+/* === Handy perfekt (Stand 01.12.2026) ======================================================= */
+@media (max-width: 760px) {
+  body { padding-bottom: calc(4rem + env(safe-area-inset-bottom)); }
+  .schnell { padding-bottom: env(safe-area-inset-bottom); background: var(--nachtblau); }
+  /* Ticker: jede Meldung passt in ihre Karte, nichts ragt in die nächste */
+  .melder { width: min(21rem, 86vw); padding: 1rem 1.1rem; gap: .1rem .8rem; }
+  .melder-zeit { font-size: 2.6rem; }
+  .melder-art { white-space: normal; }
+  /* Abteilungs-Kacheln: Zahl und Beschriftung vollständig */
+  .abteilungen .kachel { aspect-ratio: auto; min-height: 5rem; padding: .5rem .25rem; }
+  .abteilungen .kachel-zahl { font-size: 2.6rem; }
+  .abteilungen .kachel-zahl small { font-size: .6875rem; letter-spacing: .06em; }
+  /* Bildband: roter Textkasten unter dem Foto statt darüber */
+  .bildband img { height: 15rem; }
+  .bildband-text { position: static; padding: 1.1rem var(--rand) 1.25rem; }
+  /* Fußzeile */
+  .fuss { padding: 2.5rem 0 1.5rem; }
+  .fuss-claim { font-size: 1.875rem; margin-bottom: 1.75rem; }
+  .fuss-raster { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: 1.75rem 1.25rem; }
+  .fuss-raster > :first-child { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: .5rem 1rem; padding-bottom: 1.5rem; border-bottom: 2px solid var(--weiss); }
+  .fuss-raster > :first-child h2 { grid-column: 1 / -1; }
+  .fuss-raster > :first-child .social { margin: 0; }
+  .fuss-raster > :last-child { grid-column: 1 / -1; }
+  .fuss-raster > :last-child ul { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); column-gap: 1.25rem; }
+  .fuss ul a { white-space: normal; }
+  .fuss h2 { margin-bottom: .6rem; }
+  .fuss ul { gap: .15rem; }
+  .fuss ul a { display: block; padding: .3rem 0; }
+  .fuss-unten { margin-top: 2rem; padding-top: 1.25rem; gap: .75rem; }
+  .fuss-recht { gap: .5rem 1.25rem; font-size: .9375rem; }
+  .fuss-copy { font-size: .875rem; }
+  .stunden li > span:not(.visually-hidden) { font-size: .75rem; }
+}
+@media (max-width: 760px) {
+  /* lange deutsche Wörter (Waldbrandgefahrenindex, Hauptfeuerwehrmann) trennen statt überlaufen */
+  h1, h2, h3, p, li, dd, dt, b, strong, figcaption, .lead { hyphens: auto; overflow-wrap: break-word; }
+  .ansprech { grid-template-columns: 6.5rem minmax(0, 1fr); gap: 1rem; }
+  .ansprech img { width: 6.5rem; min-height: 7rem; }
+  .ansprech a { overflow-wrap: anywhere; }
+}
+@media (max-width: 400px) {
+  .ansprech { grid-template-columns: minmax(0, 1fr); }
+  .ansprech img { width: 100%; height: 12rem; }
+  .ansprech > div { padding: 0 1.1rem 1.1rem; }
+}
+@media (max-width: 400px) { .ek-fahrzeuge li { grid-template-columns: 5.5rem minmax(0, 1fr); } .ek-fahrzeuge span { white-space: normal; } }
+</style>
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="../assets/js/site.js" defer></script>
+  <link rel="icon" href="../favicon.ico" sizes="48x48">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+      <meta property="og:type" content="website">
+  <meta property="og:title" content="Kaminbrand am 16.05.2020">
+    <meta property="og:image" content="https://advema.github.io/fflimbach/vorschau/einsatz/kaminbrand.jpg">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Kaminbrand am 16.05.2020">
+  <meta property="og:url" content="https://advema.github.io/fflimbach/einsatzberichte/kaminbrand">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:description" content="Die Feuerwehr Hünstetten wurde am Samstagmorgen zu einem Kaminbrand nach Limbach alarmiert. Beim Eintreffen an der Einsatzstelle schlugen bereits die ">
+  <meta property="og:site_name" content="Feuerwehr Hünstetten-Limbach">
+  <meta property="og:locale" content="de_DE">
+  </head>
+<body>
+<a class="skip" href="kaminbrand.html#inhalt">Zum Inhalt springen</a>
+
+<header class="kopf">
+  <div class="kopf-innen">
+    <a class="logo" href="../index.html">
+      <img src="../assets/logo.svg" alt="Feuerwehr Limbach – zur Startseite" width="396" height="100">
+    </a>
+    <button class="menue-knopf" type="button" aria-label="Menü öffnen" aria-expanded="false" aria-controls="hauptmenue"><span></span></button>
+    <nav id="hauptmenue" aria-label="Hauptmenü">
+      <ul class="nav-liste">
+                  <li class="nav-gruppe">
+                          <button type="button" class="nav-link nav-schalter" aria-expanded="false" aria-controls="menu-0">
+                Förderverein                                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="mega" id="menu-0">
+                <div class="mega-innen">
+                                      <div class="mega-spalte">
+                      <p class="mega-kopf">Der Verein</p>
+                      <ul>
+                                                  <li><a href="../foerderverein.html">
+                            <b>Über den Verein</b><span>Seit 1934, über 200 Mitglieder</span>
+                          </a></li>
+                                                  <li><a href="../foerderverein/vorstand.html">
+                            <b>Vorstand</b><span>Ansprechpartner im Verein</span>
+                          </a></li>
+                                                  <li><a href="../termine.html">
+                            <b>Termine</b><span>Osterfeuer, Grillfest, Versammlungen</span>
+                          </a></li>
+                                                  <li><a href="../foerderverein/chronik.html">
+                            <b>Chronik</b><span>Über 90 Jahre Feuerwehr in Limbach</span>
+                          </a></li>
+                                                  <li><a href="../foerderverein/satzung.html">
+                            <b>Satzung</b><span>Der Vereinszweck im Wortlaut</span>
+                          </a></li>
+                                                  <li><a href="../foerderverein/beitreten.html">
+                            <b>Beitrittserklärung Förderverein</b><span>Formular zum Ausdrucken</span>
+                          </a></li>
+                                              </ul>
+                    </div>
+                                                        <a class="mega-teaser mega-teaser--verein" href="../foerderverein/beitreten.html">
+                      <span class="label">Mitglied werden</span>
+                      <b><small>ab</small> 20 €</b>
+                      <span class="mega-teaser-titel">im Jahr. Damit unterstützt du Einsatzabteilung und Jugendfeuerwehr.</span>
+                      <span class="pfeil-link">Zur Beitrittserklärung</span>
+                    </a>
+                                                        <a class="mega-bild" href="../foerderverein.html">
+                      <picture><source type="image/avif" srcset="../uploads/2026/11/7ebcf4eedb5bfa2e_t.avif 480w, ../uploads/2026/11/7ebcf4eedb5bfa2e_s.avif 768w, ../uploads/2026/11/7ebcf4eedb5bfa2e_m.avif 1024w, ../uploads/2026/11/7ebcf4eedb5bfa2e.avif 1920w" sizes="760px"><img src="../uploads/2026/11/7ebcf4eedb5bfa2e.webp" srcset="../uploads/2026/11/7ebcf4eedb5bfa2e_t.webp 480w, ../uploads/2026/11/7ebcf4eedb5bfa2e_s.webp 768w, ../uploads/2026/11/7ebcf4eedb5bfa2e_m.webp 1024w, ../uploads/2026/11/7ebcf4eedb5bfa2e.webp 1920w" sizes="760px" alt="" width="800" height="600" loading="lazy"></picture>
+                      <span>Osterfeuer &amp; Pfingstgrillfest</span>
+                    </a>
+                                  </div>
+              </div>
+                      </li>
+                  <li class="nav-gruppe ist-aktiv">
+                          <button type="button" class="nav-link nav-schalter" aria-expanded="false" aria-controls="menu-1">
+                Einsatzabteilung                                <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="mega" id="menu-1">
+                <div class="mega-innen">
+                                      <div class="mega-spalte">
+                      <p class="mega-kopf">Die Wehr</p>
+                      <ul>
+                                                  <li><a href="../einsatzabteilung.html">
+                            <b>Die Einsatzabteilung</b><span>Wer wir sind, wann wir üben</span>
+                          </a></li>
+                                                  <li><a href="../mannschaft.html">
+                            <b>Mannschaft</b><span>27 Aktive mit Dienstgrad</span>
+                          </a></li>
+                                                  <li><a href="../feuerwehrausschuss.html">
+                            <b>Feuerwehrausschuss</b><span>Wehrführung und Ansprechpartner</span>
+                          </a></li>
+                                                  <li><a href="../technik.html">
+                            <b>Technik</b><span>Löschfahrzeug und Gerätewagen</span>
+                          </a></li>
+                                                  <li><a href="https://www.huenstetten.de/buergerservice/satzungen/110-feuerwehrsatzung.pdf" rel="noopener" target="_blank">
+                            <b>Feuerwehrsatzung ↗<span class="visually-hidden"> (öffnet neues Fenster)</span></b><span>Gemeinde Hünstetten (PDF)</span>
+                          </a></li>
+                                              </ul>
+                    </div>
+                                      <div class="mega-spalte">
+                      <p class="mega-kopf">Einsätze</p>
+                      <ul>
+                                                  <li><a href="../einsaetze.html">
+                            <b>Aktuelles Jahr</b><span>31 Einsätze 2026</span>
+                          </a></li>
+                                                  <li><a href="../einsaetze/archiv.html">
+                            <b>Einsatzarchiv</b><span>222 Einsätze seit 2014</span>
+                          </a></li>
+                                              </ul>
+                    </div>
+                                                        <a class="mega-teaser mega-teaser--melder" href="verkehrsunfall-8.html">
+                      <span class="label">Letzter Einsatz · 27.11.2026</span>
+                      <b>19:19</b>
+                      <span class="mega-teaser-titel">Verkehrsunfall</span>
+                      <span class="art-feld" style="background:#00354E">Hilfeleistung</span>
+                    </a>
+                                                        <a class="mega-bild" href="../mitmachen.html">
+                      <picture><source type="image/avif" srcset="../uploads/2026/11/1f09adf856e9ef05_t.avif 270w, ../uploads/2026/11/1f09adf856e9ef05_s.avif 432w, ../uploads/2026/11/1f09adf856e9ef05_m.avif 576w, ../uploads/2026/11/1f09adf856e9ef05.avif 900w" sizes="760px"><img src="../uploads/2026/11/1f09adf856e9ef05.webp" srcset="../uploads/2026/11/1f09adf856e9ef05_t.webp 270w, ../uploads/2026/11/1f09adf856e9ef05_s.webp 432w, ../uploads/2026/11/1f09adf856e9ef05_m.webp 576w, ../uploads/2026/11/1f09adf856e9ef05.webp 900w" sizes="760px" alt="" width="800" height="600" loading="lazy"></picture>
+                      <span>Mitmachen <i>ab 17 Jahren</i></span>
+                    </a>
+                                  </div>
+              </div>
+                      </li>
+                  <li class="nav-gruppe">
+                          <a class="nav-link" href="../jugendfeuerwehr.html">Jugendfeuerwehr</a>
+                      </li>
+                  <li class="nav-gruppe">
+                          <a class="nav-link" href="../buerger-info.html">Bürger-Info</a>
+                      </li>
+              </ul>
+      <div class="nav-extra">
+                  <a class="nav-social" href="https://www.instagram.com/feuerwehrlimbach" rel="noopener me" target="_blank" aria-label="Instagram (öffnet neues Fenster)"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+</a>
+                  <a class="nav-social" href="https://www.facebook.com/fflimbach" rel="noopener me" target="_blank" aria-label="Facebook (öffnet neues Fenster)"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+</a>
+                <a class="btn btn--rot nav-mitmachen" href="../mitmachen.html">Mitmachen</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+
+<main id="inhalt" tabindex="-1">
+  <header class="ek" style="--art:#921918">
+  <span class="kopfbild kopfbild--einsatz" aria-hidden="true"><picture><source type="image/avif" srcset="../uploads/2026/11/aed893bba75f1ad2_t.avif 480w, ../uploads/2026/11/aed893bba75f1ad2_s.avif 768w, ../uploads/2026/11/aed893bba75f1ad2_m.avif 1024w, ../uploads/2026/11/aed893bba75f1ad2.avif 1920w" sizes="100vw"><img src="../uploads/2026/11/aed893bba75f1ad2.webp" srcset="../uploads/2026/11/aed893bba75f1ad2_t.webp 480w, ../uploads/2026/11/aed893bba75f1ad2_s.webp 768w, ../uploads/2026/11/aed893bba75f1ad2_m.webp 1024w, ../uploads/2026/11/aed893bba75f1ad2.webp 1920w" sizes="100vw" alt="" width="1920" height="1440" decoding="async"></picture></span>
+  <div class="wrap">
+    <p class="ek-pfad label"><a href="../einsaetze/2020.html">Einsätze 2020</a> <span aria-hidden="true">/</span> Einsatz 10</p>
+    <div class="ek-innen">
+      <div class="ek-titel">
+        <span class="ek-art">Brandeinsatz</span>
+        <h1>Kaminbrand</h1>
+        <p class="ek-datum">Samstag, 16. Mai 2020</p>
+      </div>
+      <p class="ek-uhr"><span class="label">Alarm</span><b>08:21</b><span class="ek-uhr-nr">Einsatz <b>10</b>/2020</span></p>
+    </div>
+          <nav class="ek-jahr" aria-label="Alle Einsätze 2020">
+        <span class="label">18 Einsätze 2020</span>
+        <ol>
+                      <li><a href="kleinbrand.html" data-info="16.01.2020 · 17:56 · Kleinbrand"><span class="visually-hidden">16.01.2020: Kleinbrand</span></a></li>
+                      <li><a href="auslaufende-betriebsmittel.html" data-info="21.01.2020 · 18:36 · Auslaufende Betriebsmittel"><span class="visually-hidden">21.01.2020: Auslaufende Betriebsmittel</span></a></li>
+                      <li><a href="verdacht-lkw-brand.html" data-info="28.01.2020 · 08:47 · Verdacht Lkw-Brand"><span class="visually-hidden">28.01.2020: Verdacht Lkw-Brand</span></a></li>
+                      <li><a href="abgedecktes-dach-nach-sturm.html" data-info="10.02.2020 · 07:38 · Abgedecktes Dach nach Sturm"><span class="visually-hidden">10.02.2020: Abgedecktes Dach nach Sturm</span></a></li>
+                      <li><a href="umgestuerzter-baum-2.html" data-info="11.02.2020 · 04:45 · Umgestürzter Baum"><span class="visually-hidden">11.02.2020: Umgestürzter Baum</span></a></li>
+                      <li><a href="sturmschaden-an-ampelanlage.html" data-info="23.02.2020 · 16:14 · Sturmschaden an Ampelanlage"><span class="visually-hidden">23.02.2020: Sturmschaden an Ampelanlage</span></a></li>
+                      <li><a href="beschaedigte-gasleitung.html" data-info="02.04.2020 · 12:10 · Beschädigte Gasleitung"><span class="visually-hidden">02.04.2020: Beschädigte Gasleitung</span></a></li>
+                      <li><a href="wasserschaden-2.html" data-info="23.04.2020 · 18:58 · Wasserschaden"><span class="visually-hidden">23.04.2020: Wasserschaden</span></a></li>
+                      <li><a href="tueroeffnung-7.html" data-info="01.05.2020 · 15:08 · Türöffnung"><span class="visually-hidden">01.05.2020: Türöffnung</span></a></li>
+                      <li><a href="kaminbrand.html" aria-current="page" class="ist" data-info="16.05.2020 · 08:21 · Kaminbrand"><span class="visually-hidden">16.05.2020: Kaminbrand</span></a></li>
+                      <li><a href="waldbrand-3.html" data-info="30.05.2020 · 13:25 · Waldbrand"><span class="visually-hidden">30.05.2020: Waldbrand</span></a></li>
+                      <li><a href="kuechenbrand.html" data-info="23.06.2020 · 20:33 · Küchenbrand"><span class="visually-hidden">23.06.2020: Küchenbrand</span></a></li>
+                      <li><a href="tueroeffnung-6.html" data-info="08.07.2020 · 16:16 · Türöffnung"><span class="visually-hidden">08.07.2020: Türöffnung</span></a></li>
+                      <li><a href="waldbrand-2.html" data-info="07.08.2020 · 12:41 · Waldbrand"><span class="visually-hidden">07.08.2020: Waldbrand</span></a></li>
+                      <li><a href="bma-2.html" data-info="12.08.2020 · 14:37 · BMA"><span class="visually-hidden">12.08.2020: BMA</span></a></li>
+                      <li><a href="gasaustritt.html" data-info="12.08.2020 · 21:56 · Gasaustritt"><span class="visually-hidden">12.08.2020: Gasaustritt</span></a></li>
+                      <li><a href="verkehrsunfall.html" data-info="25.08.2020 · 18:05 · Verkehrsunfall"><span class="visually-hidden">25.08.2020: Verkehrsunfall</span></a></li>
+                      <li><a href="bma.html" data-info="07.12.2020 · 16:43 · BMA"><span class="visually-hidden">07.12.2020: BMA</span></a></li>
+                  </ol>
+      </nav>
+      </div>
+  <div class="reflexstreifen" aria-hidden="true"></div>
+</header>
+
+<section class="ek-fakten" aria-label="Einsatzdaten">
+  <dl class="wrap">
+          <div class="breit einblenden"><svg class="ek-ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c4.5-4.2 7-7.6 7-11a7 7 0 1 0-14 0c0 3.4 2.5 6.8 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+<dt class="label">Einsatzort</dt><dd>Limbach</dd></div>
+          <div class="einblenden"><svg class="ek-ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a6 6 0 0 0-6 6c0 3.5-1.2 5-2 6h16c-.8-1-2-2.5-2-6a6 6 0 0 0-6-6z"/><path d="M10 20a2 2 0 0 0 4 0"/><path d="M12 2.2V4"/></svg>
+<dt class="label">Alarmiert über</dt><dd>Melder und Sirene</dd></div>
+          <div class="einblenden"><svg class="ek-ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6.5h11.5V16H2z" /><path d="M13.5 9.5H18l3.5 3.5V16h-8z"/><path d="M2 16h3.2M8.8 16h2.9"/><circle cx="6.8" cy="17.6" r="1.9"/><circle cx="17.4" cy="17.6" r="1.9"/><path d="M15.5 11.2h3"/></svg>
+<dt class="label">Fahrzeuge</dt><dd>TSF-W</dd></div>
+      </dl>
+</section>
+
+<article class="abschnitt">
+  <div class="wrap ek-raster">
+    <div class="ek-bericht">
+      <h2 class="label ek-zwischen">Bericht</h2>
+              <div class="bericht"><p>Die Feuerwehr Hünstetten wurde am Samstagmorgen zu einem Kaminbrand nach Limbach alarmiert. Beim Eintreffen an der Einsatzstelle schlugen bereits die Flammen aus dem Kamin. Daraufhin wurde zur Unterstützung die <span class="begriff" tabindex="0">Drehleiter<span class="begriff-text"><span class="visually-hidden"> (</span>lange Leiter auf einem Fahrzeug<span class="visually-hidden">)</span></span></span> aus Idstein nachalarmiert. In Zusammenarbeit mit den Schornsteinfegern wurde der Kamin gereinigt. Nach rund einer Stunde war der Einsatz beendet und die Einsatzstelle konnte an den Hauseigentümer übergeben werden.</p></div>
+                    <div class="galerie" oncontextmenu="return false">
+                      <figure>
+              <picture><source type="image/avif" srcset="../uploads/2026/12/62243012990bb9f7_t.avif 480w, ../uploads/2026/12/62243012990bb9f7_s.avif 768w, ../uploads/2026/12/62243012990bb9f7.avif 960w" sizes="(max-width: 760px) 50vw, 320px"><img src="../uploads/2026/12/62243012990bb9f7_t.webp" srcset="../uploads/2026/12/62243012990bb9f7_t.webp 480w, ../uploads/2026/12/62243012990bb9f7_s.webp 768w, ../uploads/2026/12/62243012990bb9f7.webp 960w" sizes="(max-width: 760px) 50vw, 320px" alt="Einsatzfoto: Kaminbrand" loading="lazy" width="480" height="360" draggable="false"></picture>
+              <figcaption>Foto: Feuerwehr Limbach</figcaption>            </figure>
+                      <figure>
+              <picture><source type="image/avif" srcset="../uploads/2026/12/dd0fd30a76320eea_t.avif 480w, ../uploads/2026/12/dd0fd30a76320eea_s.avif 768w, ../uploads/2026/12/dd0fd30a76320eea.avif 960w" sizes="(max-width: 760px) 50vw, 320px"><img src="../uploads/2026/12/dd0fd30a76320eea_t.webp" srcset="../uploads/2026/12/dd0fd30a76320eea_t.webp 480w, ../uploads/2026/12/dd0fd30a76320eea_s.webp 768w, ../uploads/2026/12/dd0fd30a76320eea.webp 960w" sizes="(max-width: 760px) 50vw, 320px" alt="Einsatzfoto: Kaminbrand" loading="lazy" width="480" height="360" draggable="false"></picture>
+              <figcaption>Foto: Feuerwehr Limbach</figcaption>            </figure>
+                      <figure>
+              <picture><source type="image/avif" srcset="../uploads/2026/12/1e044882289103c2_t.avif 480w, ../uploads/2026/12/1e044882289103c2_s.avif 768w, ../uploads/2026/12/1e044882289103c2.avif 960w" sizes="(max-width: 760px) 50vw, 320px"><img src="../uploads/2026/12/1e044882289103c2_t.webp" srcset="../uploads/2026/12/1e044882289103c2_t.webp 480w, ../uploads/2026/12/1e044882289103c2_s.webp 768w, ../uploads/2026/12/1e044882289103c2.webp 960w" sizes="(max-width: 760px) 50vw, 320px" alt="Einsatzfoto: Kaminbrand" loading="lazy" width="480" height="360" draggable="false"></picture>
+              <figcaption>Foto: Feuerwehr Limbach</figcaption>            </figure>
+                  </div>
+            <p class="ek-abbinder einblenden"><b>Wir sind 24/7 einsatzbereit.</b> <span class="nowrap">Deine Feuerwehr Hünstetten-Limbach</span></p>
+    </div>
+    <aside class="ek-seite">
+              <h2 class="label ek-zwischen">Aus Limbach ausgerückt</h2>
+        <ul class="ek-fahrzeuge">
+                      <li class="einblenden">
+              <picture><source type="image/avif" srcset="../uploads/2026/11/0b772c52aeab9dd8_t.avif 480w, ../uploads/2026/11/0b772c52aeab9dd8_s.avif 768w, ../uploads/2026/11/0b772c52aeab9dd8_m.avif 1024w, ../uploads/2026/11/0b772c52aeab9dd8.avif 1920w" sizes="(max-width: 960px) 50vw, 200px"><img src="../uploads/2026/11/0b772c52aeab9dd8_t.webp" srcset="../uploads/2026/11/0b772c52aeab9dd8_t.webp 480w, ../uploads/2026/11/0b772c52aeab9dd8_s.webp 768w, ../uploads/2026/11/0b772c52aeab9dd8_m.webp 1024w, ../uploads/2026/11/0b772c52aeab9dd8.webp 1920w" sizes="(max-width: 960px) 50vw, 200px" alt="" width="480" height="300" loading="lazy"></picture>              <b>TSF-W</b>
+              <span>Florian Hünstetten 6-48</span>
+            </li>
+                  </ul>
+                    <h2 class="label ek-zwischen">Mit uns vor Ort</h2>
+        <ul class="ek-kraefte">
+          <li class="einblenden">ELW Hünstetten</li><li class="einblenden">Idstein</li><li class="einblenden">Strinz-Trinitatis</li>        </ul>
+          </aside>
+  </div>
+</article>
+
+<nav class="ek-blaettern" aria-label="Einsatz davor und danach">
+      <a class="ek-zurueck" href="tueroeffnung-7.html">
+      <span class="label">← Einsatz davor</span>
+      <b>15:08</b>
+      <span>01.05.2020 · Türöffnung</span>
+    </a>
+        <a class="ek-vor" href="waldbrand-3.html">
+      <span class="label">Einsatz danach →</span>
+      <b>13:25</b>
+      <span>30.05.2020 · Waldbrand</span>
+    </a>
+  </nav>
+
+<section class="abschnitt abschnitt--kalk" aria-labelledby="aehnlich-titel">
+  <div class="wrap">
+    <div class="abschnitt-kopf einblenden">
+      <div><span class="label">Weitere Einsätze</span><h2 class="h2" id="aehnlich-titel">Brandeinsatz</h2></div>
+      <a class="pfeil-link" href="../einsaetze/archiv.html">Zum Archiv <svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+</a>
+    </div>
+    <ul class="melderkarten">
+              <li class="einblenden"><a href="wald-flaechenbrand-15.html" style="--art:#921918">
+          <b>18:43</b>
+          <span class="label">27.09.2026 · Wallrabenstein</span>
+          <span class="mk-titel">Wald/-Flächenbrand</span>
+        </a></li>
+              <li class="einblenden"><a href="wald-flaechenbrand-13.html" style="--art:#921918">
+          <b>21:08</b>
+          <span class="label">16.08.2026 · Wallrabenstein</span>
+          <span class="mk-titel">Wald-/Flächenbrand</span>
+        </a></li>
+              <li class="einblenden"><a href="waldbrand-10.html" style="--art:#921918">
+          <b>15:50</b>
+          <span class="label">12.08.2026 · Bei Bad Schwalbach</span>
+          <span class="mk-titel">Waldbrand</span>
+        </a></li>
+          </ul>
+  </div>
+</section>
+</main>
+
+<aside class="schnell" aria-label="Schnellzugriff">
+  <a href="../einsaetze.html"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4a6 6 0 0 0-6 6c0 3.5-1.2 5-2 6h16c-.8-1-2-2.5-2-6a6 6 0 0 0-6-6z"/><path d="M10 20a2 2 0 0 0 4 0"/><path d="M12 2.2V4"/></svg>
+<span class="label">Einsätze</span></a>
+  <a href="../mitmachen.html"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.4"/><path d="M3.2 20a5.8 5.8 0 0 1 11.6 0"/><path d="M15.5 5.2a3.2 3.2 0 0 1 0 5.8"/><path d="M17.4 20a5.8 5.8 0 0 0-2.7-4.9"/></svg>
+<span class="label">Mitmachen</span></a>
+  <a href="../jugendfeuerwehr.html"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 5.5v5c0 5 3.2 8 7 9.5 3.8-1.5 7-4.5 7-9.5v-5z"/></svg>
+<span class="label">Jugend</span></a>
+  <p class="schnell-112"><b>112</b><span class="label">Notruf</span></p>
+</aside>
+
+<section class="notfall" aria-label="Notruf">
+  <div class="reflexstreifen" aria-hidden="true"></div>
+  <div class="notfall-innen">
+    <p><span class="label">Im Notfall</span> <b>112</b> <span class="label">wählen</span></p>
+  </div>
+  <div class="reflexstreifen" aria-hidden="true"></div>
+</section>
+
+<footer class="fuss">
+  <div class="wrap">
+    <p class="fuss-claim">Retten. Löschen. Bergen. Schützen.<br><span>Seit 1934 in Limbach.</span></p>
+    <div class="fuss-raster">
+      <div>
+        <h2>Feuerwehr Hünstetten-Limbach</h2>
+        <address>
+          <span style="white-space:pre-line">Feuerwehrhaus Limbach
+Hauptstraße 17A
+65510 Hünstetten</span><br>          <a href="mailto:info@ff-limbach.de">info@ff-limbach.de</a>        </address>
+                  <div class="social">
+                          <a href="https://www.instagram.com/feuerwehrlimbach" rel="noopener me" target="_blank" aria-label="Instagram (öffnet neues Fenster)"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+</a>
+                          <a href="https://www.facebook.com/fflimbach" rel="noopener me" target="_blank" aria-label="Facebook (öffnet neues Fenster)"><svg class="ico" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+</a>
+                      </div>
+              </div>
+      <div>
+        <h2>Einsatzabteilung</h2>
+        <ul>
+          <li><a href="../einsaetze.html">Einsätze 2026</a></li>
+          <li><a href="../einsaetze/archiv.html">Einsatzarchiv</a></li>
+          <li><a href="../mannschaft.html">Mannschaft</a></li>
+          <li><a href="../technik.html">Technik</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Mitmachen</h2>
+        <ul>
+          <li><a href="../mitmachen.html">In die Einsatzabteilung</a></li>
+          <li><a href="../jugendfeuerwehr.html">Jugendfeuerwehr</a></li>
+          <li><a href="../foerderverein/beitreten.html">Förderverein</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Verein</h2>
+        <ul>
+          <li><a href="../termine.html">Termine</a></li>
+          <li><a href="../foerderverein/chronik.html">Chronik</a></li>
+          <li><a href="../foerderverein/vorstand.html">Vorstand</a></li>
+          <li><a href="../kontakt.html">Kontakt</a></li>
+          <li><a href="../buerger-info.html">Bürger-Info</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fuss-unten">
+      <nav aria-label="Rechtliches" class="fuss-recht">
+        <a href="../impressum.html">Impressum</a>
+        <a href="../datenschutz.html">Datenschutz</a>
+        <a href="../barrierefreiheit.html">Barrierefreiheit</a>
+      </nav>
+      <span class="fuss-copy">© 2026 Freiwillige Feuerwehr Limbach <span class="ganz">e.V.</span></span>
+      <a href="https://www.advema.de" rel="noopener" class="advema-signatur" aria-label="Webdesign by ADVEMA">
+        <span>Webdesign by</span>
+        <img src="../assets/advema-logo.svg" alt="ADVEMA" width="90" height="20" loading="lazy" decoding="async">
+      </a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
