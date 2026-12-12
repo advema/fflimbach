@@ -76,7 +76,10 @@ ul, ol { margin: 0; }
 
 /* --- Typo-Rollen -------------------------------------------------------- */
 .display, .h1, .h2 { font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; letter-spacing: -.005em; line-height: .95; }
-.h1 { font-size: clamp(var(--s-2xl), 7vw, var(--s-3xl)); }
+.h1 { font-size: min(clamp(var(--s-2xl), 7vw, var(--s-3xl)), var(--passt, 99rem)); }
+/* Ohne Silbentrennung: --w = längstes Wort (wortbreite() in PHP), Schrift schrumpft nur so weit, dass es in die Zeile passt */
+[style*="--w:"] { --passt: calc((100vw - 2 * var(--rand)) / (var(--w) * .46)); }
+.seitenkopf-feld [style*="--w:"] { --passt: calc((100vw - 2 * var(--rand) - 2 * clamp(1.5rem, 4vw, 2.75rem)) / (var(--w) * .46)); }
 .h2 { font-size: clamp(var(--s-xl), 5vw, var(--s-2xl)); }
 .h3 { font-size: var(--s-l); font-stretch: 75%; font-weight: 750; line-height: 1.05; text-transform: uppercase; }
 :where(span, a, b, strong, small, dt, summary, label, button, figcaption, th) { line-height: 1.3; }
@@ -560,6 +563,7 @@ html:not(.js) .folie:first-child { visibility: visible; }
   .chronik-jahrzehnt { grid-template-columns: 1fr; }
   .chronik-jahrzehnt > h2 { position: static; margin-bottom: 1rem; }
   .chronik > li { grid-template-columns: 4.25rem 1fr; gap: 1rem; }
+  .chronik .jahr { padding: 1rem .375rem; text-align: center; white-space: nowrap; }
   .chronik .mit-bild { grid-template-columns: 1fr; }
 }
 
@@ -723,7 +727,7 @@ html:not(.js) .folie:first-child { visibility: visible; }
 .ek-datum { font-size: 1.125rem; font-weight: 650; white-space: nowrap; }
 .ek-titel { border-left: 4px solid var(--weiss); padding-left: clamp(1.25rem, 3vw, 2.5rem); }
 .ek-art { display: inline-block; background: var(--reflex); color: var(--russ); padding: .35rem .65rem; font-size: var(--s-xs); font-stretch: 87.5%; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; margin-bottom: .9rem; }
-.ek-titel h1 { font-size: clamp(var(--s-xl), 5vw, 4.25rem); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: .95; text-wrap: balance; overflow-wrap: break-word; hyphens: auto; }
+.ek-titel h1 { font-size: min(clamp(var(--s-xl), 5vw, 4.25rem), var(--passt, 99rem)); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: .95; text-wrap: balance; overflow-wrap: break-word; hyphens: manual; }
 
 .ek-fakten { background: var(--nachtblau); color: var(--weiss); }
 .ek-fakten dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); margin-block: 0; padding-block: 1.25rem; gap: 1rem 2rem; }
@@ -802,7 +806,7 @@ html:not(.js) .folie:first-child { visibility: visible; }
 .ort-balken i { display: block; height: 100%; background: var(--nachtblau); }
 .orte b { text-align: right; font-variant-numeric: tabular-nums; }
 @media (max-width: 960px) { .zwei-grafiken { grid-template-columns: 1fr; } }
-.leute b, .leute .grad { overflow-wrap: anywhere; hyphens: auto; }
+.leute b, .leute .grad { overflow-wrap: anywhere; hyphens: manual; }
 .ansprech + .ansprech { margin-top: 1rem; }
 
 picture { display: contents; }
@@ -884,7 +888,7 @@ picture { display: contents; }
 .ek-pfad a:hover { color: var(--reflex); border-color: var(--reflex); }
 .ek-innen { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.5rem 3rem; align-items: end; padding-bottom: 2rem; }
 .ek-titel { border: 0; padding: 0; }
-.ek-titel h1 { font-size: clamp(var(--s-2xl), 8vw, 6.5rem); line-height: .88; text-wrap: balance; hyphens: manual; overflow-wrap: normal; }
+.ek-titel h1 { font-size: min(clamp(var(--s-2xl), 8vw, 6.5rem), var(--passt, 99rem)); line-height: .88; text-wrap: balance; hyphens: manual; overflow-wrap: normal; }
 .ek-datum { margin: 1rem 0 0; font-size: 1.25rem; font-weight: 650; }
 .ek-uhr { margin: 0; display: grid; justify-items: end; text-align: right; background: var(--nachtblau); padding: 1.1rem 1.5rem 1.25rem; }
 .ek-uhr .label { color: var(--reflex); }
@@ -930,8 +934,8 @@ picture { display: contents; }
 .ek-uhr-nr { white-space: nowrap; }
 .ek-uhr-nr b { display: inline; margin: 0 .1rem; font-size: var(--s-l); line-height: 1; }
 .ek-fahrzeuge li { align-items: flex-start; text-align: left; }
-.leute .funktion { overflow-wrap: anywhere; hyphens: auto; letter-spacing: .03em; }
-.h1, .h2, .display, .ek-titel h1 { hyphens: auto; overflow-wrap: break-word; }
+.leute .funktion { overflow-wrap: anywhere; hyphens: manual; letter-spacing: .03em; }
+.h1, .h2, .display, .ek-titel h1 { hyphens: manual; overflow-wrap: break-word; }
 
 /* Slider: nur aktives und nächstes Bild sind im Layout, nur die werden geladen (loading=lazy). */
 .js .folie { display: none; }
@@ -1080,7 +1084,7 @@ picture > source { display: none; }
 .dg-karten li { background: var(--weiss); display: grid; grid-template-rows: auto auto auto; }
 .dg-abz { display: grid; place-items: center; height: 7.5rem; background: var(--nachtblau); }
 .dg-abz .abzeichen { width: 6.5rem; height: auto; }
-.dg-karten b { padding: .8rem 1rem 0; font-size: 1rem; overflow-wrap: anywhere; hyphens: auto; }
+.dg-karten b { padding: .8rem 1rem 0; font-size: 1rem; overflow-wrap: anywhere; hyphens: manual; }
 .dg-zahl { padding: .15rem 1rem .9rem; font-size: .875rem; font-weight: 700; color: var(--wehrrot); white-space: nowrap; }
 .dg-leer .dg-zahl { color: var(--russ); font-weight: 500; }
 @media (max-width: 960px) { .dg-reihe { grid-template-columns: 1fr; } }
@@ -1385,7 +1389,7 @@ picture > source { display: none; }
 .index-grenze { display: flex; gap: .75rem; align-items: center; margin-top: 1rem; padding: .8rem 1rem; background: var(--wehrrot); color: var(--weiss); font-size: 1.0625rem; line-height: 1.35; }
 .index-grenze .ico { flex: none; width: 1.75rem; height: 1.75rem; color: var(--reflex); }
 /* Jahreslauf */
-.jahr { padding: 1.25rem !important; }
+.grafik.jahr { padding: 1.25rem !important; }
 .jahr-raster { position: relative; grid-template-columns: minmax(10rem, 13rem) repeat(12, minmax(0, 1fr)); gap: .6rem 3px; }
 .jahr-monat { font-size: .8125rem; padding: .2rem 0; }
 .jahr-monat.ist-jetzt { background: var(--wehrrot); color: var(--weiss); }
@@ -1453,7 +1457,7 @@ picture > source { display: none; }
 @media (max-width: 520px) {
   .haus { padding: .75rem .5rem .75rem !important; }
   .geschoss { grid-template-columns: 2rem minmax(0, 1fr); }
-  .geschoss .raum b { font-size: .8125rem; hyphens: auto; overflow-wrap: anywhere; }
+  .geschoss .raum b { font-size: .8125rem; hyphens: manual; overflow-wrap: anywhere; }
   .text--ratgeber .geschoss .raum { padding: 0 .25rem .6rem; }
   .haus .haus-legende .raum-status { font-size: .6875rem; }
 }
@@ -1671,8 +1675,8 @@ h1, h2, h3, h4 { text-wrap: balance; }
   .stunden li > span:not(.visually-hidden) { font-size: .75rem; }
 }
 @media (max-width: 760px) {
-  /* lange deutsche Wörter (Waldbrandgefahrenindex, Hauptfeuerwehrmann) trennen statt überlaufen */
-  h1, h2, h3, p, li, dd, dt, b, strong, figcaption, .lead { hyphens: auto; overflow-wrap: break-word; }
+  /* keine Silbentrennung (Wunsch Dennis), break-word nur als Notbremse */
+  h1, h2, h3, p, li, dd, dt, b, strong, figcaption, .lead { hyphens: manual; overflow-wrap: break-word; }
   .ansprech { grid-template-columns: 6.5rem minmax(0, 1fr); gap: 1rem; }
   .ansprech img { width: 6.5rem; min-height: 7rem; }
   .ansprech a { overflow-wrap: anywhere; }
@@ -1683,6 +1687,31 @@ h1, h2, h3, h4 { text-wrap: balance; }
   .ansprech > div { padding: 0 1.1rem 1.1rem; }
 }
 @media (max-width: 400px) { .ek-fahrzeuge li { grid-template-columns: 5.5rem minmax(0, 1fr); } .ek-fahrzeuge span { white-space: normal; } }
+/* Ohne Silbentrennung: lange Wörter auf schmalen Handys passend machen (werkzeuge/trennung-pruefen.js) */
+@media (max-width: 400px) {
+  .fuss h2 { font-stretch: 75%; letter-spacing: .03em; }
+  .start-termin-titel, .termin h2 { font-size: 1.5rem; }
+  .eltern-fakten li { padding: 1.1rem 1.1rem; }
+  .eltern-fakten b { font-size: min(var(--s-2xl), 11.5vw); }
+}
+@media (max-width: 360px) {
+  .abteilungen .h2 { font-size: 1.25rem; }
+  .ort-name { font-size: 1rem; }
+  .leute .grad { font-stretch: 75%; font-size: .8125rem; }
+  .nummern ul, .eltern-fakten { grid-template-columns: minmax(0, 1fr); }
+  .nummern li { border-left: 0; }
+  .nummern li + li { border-top: 2px solid var(--weiss); }
+}
+@media (max-width: 400px) {
+  .geschoss { grid-template-columns: 2rem minmax(0, 1fr); }
+  .geschoss-name { writing-mode: vertical-rl; transform: rotate(180deg); }
+  .geschoss .raum b { font-size: .9375rem; font-stretch: 62.5%; }
+  .raum-status { padding-inline: .3rem; letter-spacing: .02em; font-stretch: 75%; }
+}
+@media (max-width: 340px) { .geschoss .raum b { font-size: .8125rem; } .text--ratgeber .geschoss .raum { padding-inline: .15rem; } }
+@media (max-width: 400px) { .dg-karten b { font-stretch: 75%; padding-inline: .6rem; } }
+@media (max-width: 340px) { .dg-karten b { font-stretch: 62.5%; font-size: .9375rem; } }
+@media (max-width: 360px) { .fuss-raster { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .fuss-raster h2 { letter-spacing: .03em; } }
 </style>
   <script>document.documentElement.classList.add('js')</script>
   <script src="../assets/js/site.js" defer></script>
@@ -1700,7 +1729,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
   <meta property="og:description" content="Heute Morgen wurde die Feuerwehr zu einem Verkehrsunfall mit gemeldeter eingeklemmter Person zwischen Limbach und Strinz-Trinitatis alarmiert. Die Per">
   <meta property="og:site_name" content="Feuerwehr Hünstetten-Limbach">
   <meta property="og:locale" content="de_DE">
-  </head>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Verkehrsunfall in L3275 Strinz-Trinitatis \u003E Limbach","description":"Heute Morgen wurde die Feuerwehr zu einem Verkehrsunfall mit gemeldeter eingeklemmter Person zwischen Limbach und Strinz-Trinitatis alarmiert. Die Per","datePublished":"2018-12-18T08:11:00+01:00","dateModified":"2026-12-01T12:00:37+01:00","image":"https://advema.github.io/fflimbach/vorschau/einsatz/verkehrsunfall-2.jpg","mainEntityOfPage":"https://advema.github.io/fflimbach/einsatzberichte/verkehrsunfall-2","author":{"@type":"Organization","name":"Gemeindefeuerwehr Hünstetten"},"publisher":{"@type":"Organization","name":"Freiwillige Feuerwehr Hünstetten-Limbach","url":"https://advema.github.io/fflimbach/","logo":{"@type":"ImageObject","url":"https://advema.github.io/fflimbach/assets/apple-touch-icon.png"}}}</script></head>
 <body>
 <a class="skip" href="verkehrsunfall-2.html#inhalt">Zum Inhalt springen</a>
 
@@ -1831,7 +1860,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
     <div class="ek-innen">
       <div class="ek-titel">
         <span class="ek-art">Hilfeleistung</span>
-        <h1>Verkehrsunfall</h1>
+        <h1 style="--w:14">Verkehrsunfall</h1>
         <p class="ek-datum">Dienstag, 18. Dezember 2018</p>
       </div>
       <p class="ek-uhr"><span class="label">Alarm</span><b>08:11</b><span class="ek-uhr-nr">Einsatz <b>17</b>/2018</span></p>
@@ -1865,7 +1894,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
 <section class="ek-fakten" aria-label="Einsatzdaten">
   <dl class="wrap">
           <div class="breit einblenden"><svg class="ek-ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21c4.5-4.2 7-7.6 7-11a7 7 0 1 0-14 0c0 3.4 2.5 6.8 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
-<dt class="label">Einsatzort</dt><dd>L3275 Strinz-T &gt; Limbach</dd></div>
+<dt class="label">Einsatzort</dt><dd>L3275 Strinz-Trinitatis &gt; Limbach</dd></div>
           <div class="einblenden"><svg class="ek-ico" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 6.5h11.5V16H2z" /><path d="M13.5 9.5H18l3.5 3.5V16h-8z"/><path d="M2 16h3.2M8.8 16h2.9"/><circle cx="6.8" cy="17.6" r="1.9"/><circle cx="17.4" cy="17.6" r="1.9"/><path d="M15.5 11.2h3"/></svg>
 <dt class="label">Fahrzeuge</dt><dd>TSF-W</dd></div>
       </dl>
@@ -1989,6 +2018,7 @@ Hauptstraße 17A
           <li><a href="../mitmachen.html">In die Einsatzabteilung</a></li>
           <li><a href="../jugendfeuerwehr.html">Jugendfeuerwehr</a></li>
           <li><a href="../foerderverein/beitreten.html">Förderverein</a></li>
+          <li><a href="../mitmachen/arbeitgeber.html">Infos für Arbeitgeber</a></li>
         </ul>
       </div>
       <div>
