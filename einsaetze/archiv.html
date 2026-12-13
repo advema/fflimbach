@@ -987,13 +987,13 @@ picture > source { display: none; }
 .emonat > h2 { display: flex; align-items: baseline; gap: 1rem; font-size: var(--s-xl); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; padding-bottom: .6rem; border-bottom: 3px solid var(--russ); margin-bottom: .75rem; }
 .emonat > h2 span { font-size: 1rem; font-stretch: 87.5%; font-weight: 650; color: var(--wehrrot); text-transform: none; }
 .eliste { list-style: none; padding: 0; display: grid; gap: .6rem; }
-.eliste a { display: grid; grid-template-columns: 4.5rem 5.5rem minmax(0, 1fr) auto; gap: 1.25rem; align-items: center; padding: .9rem 1.25rem .9rem 0; background: var(--kalk); border-left: 10px solid var(--art); text-decoration: none; transition: background-color .15s, transform .2s var(--weich); }
+.eliste a { display: grid; grid-template-columns: 4.5rem minmax(5.5rem, max-content) minmax(0, 1fr) auto; gap: 1.25rem; align-items: center; padding: .9rem 1.25rem .9rem 0; background: var(--kalk); border-left: 10px solid var(--art); text-decoration: none; transition: background-color .15s, transform .2s var(--weich); }
 .eliste a:hover { background: var(--nachtblau); color: var(--weiss); transform: translateX(4px); }
 .eliste a:hover .el-art { color: var(--reflex); }
 .el-tag { display: grid; justify-items: center; }
 .el-tag b { font-size: var(--s-xl); font-stretch: 50%; font-weight: 800; line-height: .85; font-variant-numeric: tabular-nums; }
 .el-tag span { font-size: .875rem; font-weight: 700; text-transform: uppercase; }
-.el-zeit { font-size: var(--s-l); font-stretch: 50%; font-weight: 800; font-variant-numeric: tabular-nums; }
+.el-zeit { white-space: nowrap; font-size: var(--s-l); font-stretch: 50%; font-weight: 800; font-variant-numeric: tabular-nums; }
 .el-text { display: grid; gap: .1rem; min-width: 0; }
 .el-art { font-size: .875rem; font-stretch: 87.5%; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--art); }
 .el-titel { font-size: 1.25rem; font-weight: 650; line-height: 1.25; }
@@ -1062,7 +1062,7 @@ picture > source { display: none; }
 .ejk-jahre { position: relative; }
 
 /* Einsatzzeilen: Datumsblock in der Farbe der Einsatzart */
-.eliste a { grid-template-columns: 5.5rem 5.5rem minmax(0, 1fr) auto; padding: 0 1.25rem 0 0; border-left: 0; min-height: 5.25rem; }
+.eliste a { grid-template-columns: 5.5rem minmax(5.5rem, max-content) minmax(0, 1fr) auto; padding: 0 1.25rem 0 0; border-left: 0; min-height: 5.25rem; }
 .el-tag { align-self: stretch; align-content: center; background: var(--art); color: var(--weiss); }
 .el-tag b { font-size: var(--s-2xl); }
 .el-zeit { font-size: var(--s-xl); }
@@ -2011,7 +2011,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
             <span class="jk-kopf"><span class="jahr">2025</span><span class="jk-zahl"><b>19</b> Einsätze</span></span>
             <span class="jk-steine" aria-hidden="true"><i style="background:var(--art-fehl)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-fehl)"></i><i style="background:var(--art-fehl)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-bma)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-fehl)"></i><i style="background:var(--art-fehl)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-bma)"></i><i style="background:var(--art-bma)"></i><i style="background:var(--art-bma)"></i><i style="background:var(--art-bma)"></i><i style="background:var(--art-hilfe)"></i></span>
             <span class="jk-arten">
-              <span><i style="background:#921918"></i><b>6</b> Brandeinsatz</span><span><i style="background:#9A4A00"></i><b>5</b> Brandmeldeanlage</span><span><i style="background:#545F69"></i><b>5</b> Fehlalarm</span><span><i style="background:#00354E"></i><b>3</b> Hilfeleistung</span>            </span>
+              <span><i style="background:#921918"></i><b>6</b> Brandeinsatz</span><span><i style="background:#545F69"></i><b>5</b> Fehlalarm</span><span><i style="background:#9A4A00"></i><b>5</b> Brandmeldeanlage</span><span><i style="background:#00354E"></i><b>3</b> Hilfeleistung</span>            </span>
           </a>
         </li>
               <li class="einblenden">
@@ -2035,7 +2035,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
             <span class="jk-kopf"><span class="jahr">2022</span><span class="jk-zahl"><b>23</b> Einsätze</span></span>
             <span class="jk-steine" aria-hidden="true"><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-fehl)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-fehl)"></i><i style="background:var(--art-fehl)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-fehl)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-bma)"></i><i style="background:var(--art-hilfe)"></i></span>
             <span class="jk-arten">
-              <span><i style="background:#921918"></i><b>9</b> Brandeinsatz</span><span><i style="background:#00354E"></i><b>9</b> Hilfeleistung</span><span><i style="background:#545F69"></i><b>4</b> Fehlalarm</span><span><i style="background:#9A4A00"></i><b>1</b> Brandmeldeanlage</span>            </span>
+              <span><i style="background:#00354E"></i><b>9</b> Hilfeleistung</span><span><i style="background:#921918"></i><b>9</b> Brandeinsatz</span><span><i style="background:#545F69"></i><b>4</b> Fehlalarm</span><span><i style="background:#9A4A00"></i><b>1</b> Brandmeldeanlage</span>            </span>
           </a>
         </li>
               <li class="einblenden">
@@ -2059,7 +2059,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
             <span class="jk-kopf"><span class="jahr">2019</span><span class="jk-zahl"><b>19</b> Einsätze</span></span>
             <span class="jk-steine" aria-hidden="true"><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-bma)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-fehl)"></i><i style="background:var(--art-bma)"></i><i style="background:var(--art-bma)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-brand)"></i><i style="background:var(--art-bma)"></i><i style="background:var(--art-hilfe)"></i><i style="background:var(--art-hilfe)"></i></span>
             <span class="jk-arten">
-              <span><i style="background:#00354E"></i><b>10</b> Hilfeleistung</span><span><i style="background:#9A4A00"></i><b>4</b> Brandmeldeanlage</span><span><i style="background:#921918"></i><b>4</b> Brandeinsatz</span><span><i style="background:#545F69"></i><b>1</b> Fehlalarm</span>            </span>
+              <span><i style="background:#00354E"></i><b>10</b> Hilfeleistung</span><span><i style="background:#921918"></i><b>4</b> Brandeinsatz</span><span><i style="background:#9A4A00"></i><b>4</b> Brandmeldeanlage</span><span><i style="background:#545F69"></i><b>1</b> Fehlalarm</span>            </span>
           </a>
         </li>
               <li class="einblenden">
@@ -2221,9 +2221,9 @@ h1, h2, h3, h4 { text-wrap: balance; }
                   <li><span class="ort-name">Strinz-Trinitatis</span><span class="ort-balken"><i style="width:27%"></i></span><b>19</b></li>
                   <li><span class="ort-name">Wallrabenstein</span><span class="ort-balken"><i style="width:26%"></i></span><b>18</b></li>
                   <li><span class="ort-name">Görsroth</span><span class="ort-balken"><i style="width:11%"></i></span><b>8</b></li>
-                  <li><span class="ort-name">B417 Bereich Hühnerkirche</span><span class="ort-balken"><i style="width:6%"></i></span><b>4</b></li>
                   <li><span class="ort-name">B417 in Richtung Limburg</span><span class="ort-balken"><i style="width:6%"></i></span><b>4</b></li>
                   <li><span class="ort-name">L3275 Limbach &gt; Strinz-Trinitatis</span><span class="ort-balken"><i style="width:6%"></i></span><b>4</b></li>
+                  <li><span class="ort-name">Oberlibbach</span><span class="ort-balken"><i style="width:6%"></i></span><b>4</b></li>
               </ol>
       <a class="btn btn--rot" href="../mitmachen.html" style="margin-top:1.5rem">Beim nächsten Einsatz dabei sein</a>
     </div>

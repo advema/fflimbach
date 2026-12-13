@@ -987,13 +987,13 @@ picture > source { display: none; }
 .emonat > h2 { display: flex; align-items: baseline; gap: 1rem; font-size: var(--s-xl); font-stretch: 62.5%; font-weight: 800; text-transform: uppercase; line-height: 1; padding-bottom: .6rem; border-bottom: 3px solid var(--russ); margin-bottom: .75rem; }
 .emonat > h2 span { font-size: 1rem; font-stretch: 87.5%; font-weight: 650; color: var(--wehrrot); text-transform: none; }
 .eliste { list-style: none; padding: 0; display: grid; gap: .6rem; }
-.eliste a { display: grid; grid-template-columns: 4.5rem 5.5rem minmax(0, 1fr) auto; gap: 1.25rem; align-items: center; padding: .9rem 1.25rem .9rem 0; background: var(--kalk); border-left: 10px solid var(--art); text-decoration: none; transition: background-color .15s, transform .2s var(--weich); }
+.eliste a { display: grid; grid-template-columns: 4.5rem minmax(5.5rem, max-content) minmax(0, 1fr) auto; gap: 1.25rem; align-items: center; padding: .9rem 1.25rem .9rem 0; background: var(--kalk); border-left: 10px solid var(--art); text-decoration: none; transition: background-color .15s, transform .2s var(--weich); }
 .eliste a:hover { background: var(--nachtblau); color: var(--weiss); transform: translateX(4px); }
 .eliste a:hover .el-art { color: var(--reflex); }
 .el-tag { display: grid; justify-items: center; }
 .el-tag b { font-size: var(--s-xl); font-stretch: 50%; font-weight: 800; line-height: .85; font-variant-numeric: tabular-nums; }
 .el-tag span { font-size: .875rem; font-weight: 700; text-transform: uppercase; }
-.el-zeit { font-size: var(--s-l); font-stretch: 50%; font-weight: 800; font-variant-numeric: tabular-nums; }
+.el-zeit { white-space: nowrap; font-size: var(--s-l); font-stretch: 50%; font-weight: 800; font-variant-numeric: tabular-nums; }
 .el-text { display: grid; gap: .1rem; min-width: 0; }
 .el-art { font-size: .875rem; font-stretch: 87.5%; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--art); }
 .el-titel { font-size: 1.25rem; font-weight: 650; line-height: 1.25; }
@@ -1062,7 +1062,7 @@ picture > source { display: none; }
 .ejk-jahre { position: relative; }
 
 /* Einsatzzeilen: Datumsblock in der Farbe der Einsatzart */
-.eliste a { grid-template-columns: 5.5rem 5.5rem minmax(0, 1fr) auto; padding: 0 1.25rem 0 0; border-left: 0; min-height: 5.25rem; }
+.eliste a { grid-template-columns: 5.5rem minmax(5.5rem, max-content) minmax(0, 1fr) auto; padding: 0 1.25rem 0 0; border-left: 0; min-height: 5.25rem; }
 .el-tag { align-self: stretch; align-content: center; background: var(--art); color: var(--weiss); }
 .el-tag b { font-size: var(--s-2xl); }
 .el-zeit { font-size: var(--s-xl); }
@@ -1903,7 +1903,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
           <p class="buehne-stand">
         <span class="label">Einsätze 2026</span>
         <b data-zaehler="31">31</b>
-        <span class="text">Letzter Alarm vor 14 Tagen</span>
+        <span class="text">Letzter Alarm vor 15 Tagen</span>
       </p>
       </div>
 </section>
@@ -1990,7 +1990,7 @@ h1, h2, h3, h4 { text-wrap: balance; }
     <div class="ehrenamt-text einblenden">
       <span class="label" style="color:var(--wehrrot);display:block;margin-bottom:.75rem">Rund 700 Einwohner, eine Feuerwehr</span>
       <h2 class="h2" id="ehrenamt-titel">Tagsüber wird es knapp.</h2>
-      <p class="lead">Limbach ist eine von neun Ortsteilwehren in Hünstetten. Abends und am Wochenende sind wir schnell genug Leute. Unter der Woche arbeiten viele von uns außerhalb, und genau dann geht oft der Melder.</p>
+      <p class="lead">Limbach ist eine von neun Ortsteilwehren in Hünstetten. Abends und am Wochenende haben wir schnell genug Leute zusammen. Unter der Woche arbeiten viele von uns außerhalb, und genau dann geht oft der Melder.</p>
       <ul class="wenn">
         <li>Was wäre, wenn es bei dir zu Hause brennt?</li>
         <li>Was wäre, wenn genau dann niemand von uns im Ort ist?</li>
@@ -2084,7 +2084,7 @@ Jugendwartin schreiben</a>
       <div><picture><source type="image/avif" srcset="uploads/2026/11/0b772c52aeab9dd8_t.avif 480w, uploads/2026/11/0b772c52aeab9dd8_s.avif 768w, uploads/2026/11/0b772c52aeab9dd8_m.avif 1024w, uploads/2026/11/0b772c52aeab9dd8.avif 1920w" sizes="(max-width: 760px) 100vw, 60vw"><img src="uploads/2026/11/0b772c52aeab9dd8.webp" srcset="uploads/2026/11/0b772c52aeab9dd8_t.webp 480w, uploads/2026/11/0b772c52aeab9dd8_s.webp 768w, uploads/2026/11/0b772c52aeab9dd8_m.webp 1024w, uploads/2026/11/0b772c52aeab9dd8.webp 1920w" sizes="(max-width: 760px) 100vw, 60vw" alt="Das Löschfahrzeug der Feuerwehr Limbach" width="1920" height="1440" loading="lazy" style="aspect-ratio:16/10"></picture></div>
     </figure>
     <div class="einblenden">
-      <span class="label" style="color:var(--wehrrot)">Rückt fast immer als erstes aus</span>
+      <span class="label" style="color:var(--wehrrot)">Rückt fast immer als Erstes aus</span>
       <h2 class="h2" id="technik-titel">TSF-W</h2>
       <p class="funkruf">Florian Hünstetten 6-48</p>
       <p class="lead">Unser Löschfahrzeug, ausgeschrieben Tragkraftspritzenfahrzeug mit Wassertank: 750 Liter Wasser, eine tragbare Pumpe und Atemschutzgeräte an Bord. Dazu kommt der Gerätewagen Logistik, der Material und weitere Einsatzkräfte nachbringt.</p>
